@@ -124229,6 +124229,28 @@
     - CMV
   :file: data/iec-60335-2-115-2026-exv-cmv.yaml
 - :id:
+    _type: pubid:iec:corrigendum
+    number: '2'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '40'
+      year: '2022'
+  :file: data/iec-60335-2-40-2022-cor2-2026.yaml
+- :id:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '40'
+      year: '2024'
+  :file: data/iec-60335-2-40-2024-cor1-2026.yaml
+- :id:
     _type: pubid:iec:international-standard
     number: '60336'
     year: '1970'
@@ -159097,6 +159119,29 @@
     number: '60734'
     year: '2012'
   :file: data/iec-60734-2012.yaml
+- :id:
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60734'
+      year: '2012'
+  :file: data/iec-60734-2012-amd1-2026.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:consolidated-identifier
+      identifiers:
+      - _type: pubid:iec:international-standard
+        number: '60734'
+        year: '2012'
+      - _type: pubid:iec:amendment
+        number: '1'
+        year: '2026'
+    vap:
+    - CSV
+  :file: data/iec-60734-2012+amd1-2026-csv.yaml
 - :id:
     _type: pubid:iec:international-standard
     number: '60735'
@@ -231539,6 +231584,12 @@
     year: '2020'
   :file: data/iec-62109-3-2020.yaml
 - :id:
+    _type: pubid:iec:international-standard
+    number: '62109'
+    part: '1'
+    year: '2026'
+  :file: data/iec-62109-1-2026.yaml
+- :id:
     _type: pubid:iec:corrigendum
     number: '1'
     year: '2015'
@@ -262520,6 +262571,13 @@
     part: '1'
     year: '2021'
   :file: data/iec-tr-63378-1-2021.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '63378'
+    part: '2'
+    subpart: '2'
+    year: '2026'
+  :file: data/iec-63378-2-2-2026.yaml
 - :id:
     _type: pubid:iec:technical-specification
     number: '63379'

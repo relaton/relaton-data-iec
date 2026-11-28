@@ -74,6 +74,24 @@ language:
 - fr
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63554:2026 specifies safety requirements for LED lamps for operation on DC supplies up to 1 500 V or on AC supplies up to 1 000 V. This document does not include requirements for performance characteristics of LED lamps.<br/>
+    This document does not apply to:<br/>
+    - LED packages;<br/>
+    - LED lamps for automotive lighting;<br/>
+    - OLED lamps;<br/>
+    - LED modules.<br/>
+    This first edition cancels and replaces IEC 62560:2011, IEC 62560:2011/AMD1:2015, IEC 62838:2015, IEC 62931:2017 and IEC 62776:2014. This edition constitutes a technical revision.<br/>
+    This edition includes the following significant technical changes with respect to the previous edition:<br/>
+    a) combination of the contents of IEC 62560, IEC 62838, IEC 62931 and IEC 62776 into a single stand-alone document;<br/>
+    b) introduction of:<br/>
+        1) particular requirements for single-capped LEDni lamps;<br/>
+        2) particular requirements for double-capped LEDi lamps and<br/>
+        3) particular requirements for double-capped LEDni lamps as new parts of the document;<br/>
+        4) particular requirements for single-capped LED lamps designed to retrofit fluorescent lamps.
 status:
   stage:
     abbreviation: RFDIS
@@ -86,3 +104,10 @@ ext:
   doctype:
     content: international-standard
   flavor: iec
+  ics:
+  - code: 29.140.10
+    text: Lamp caps and holders
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  - code: 29.140.99
+    text: Other standards related to lamps
