@@ -9,11 +9,13 @@ title:
   type: title-main
 - language: en
   script: Latn
-  content: 'Part 207: Particular requirements for control gear -- LED modules (device type 6)'
+  content: 'Part 207: Particular requirements for control gear -- LED modules (device
+    type 6)'
   type: title-part
 - language: en
   script: Latn
-  content: 'Digital addressable lighting interface - Part 207: Particular requirements for control gear -- LED modules (device type 6)'
+  content: 'Digital addressable lighting interface - Part 207: Particular requirements
+    for control gear -- LED modules (device type 6)'
   type: main
 - language: fr
   script: Latn
@@ -21,11 +23,13 @@ title:
   type: title-main
 - language: fr
   script: Latn
-  content: 'Partie 207: Exigences particulières pour les appareillages de commande -- Modules de LED (dispositifs de type 6)'
+  content: 'Partie 207: Exigences particulières pour les appareillages de commande
+    -- Modules de LED (dispositifs de type 6)'
   type: title-part
 - language: fr
   script: Latn
-  content: 'Interface d’éclairage adressable numérique - Partie 207: Exigences particulières pour les appareillages de commande -- Modules de LED (dispositifs de type 6)'
+  content: 'Interface d’éclairage adressable numérique - Partie 207: Exigences particulières
+    pour les appareillages de commande -- Modules de LED (dispositifs de type 6)'
   type: main
 source:
 - type: src
@@ -87,58 +91,60 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     IEC 62386-207:2018 specifies a bus system for control by digital signals of electronic ligthing equipment which is in line with the requirements of IEC 61347 (all parts), with the addition of DC supplies.<br/>
     This second edition cancels and replaces the first edition published in 2009. This edition constitutes a technical revision.<br/>
     This edition includes the following significant technical changes with respect to the previous edition:
+    <ol style="list-style-type:lower-alpha">
+    	<li>fast fade time has been redefined;</li>
+    	<li>short circuit and open circuit have been deleted;</li>
+    	<li>physical selection has been deleted;</li>
+    	<li>dimming curve selection has been moved to a separate part;</li>
+    	<li>load increase, load decrease and reference measurement have been moved to a separate part;</li>
+    	<li>thermal gear and lamp protection have been moved to separate parts;</li>
+    	<li>LED module integrated has been moved to a separate part;</li>
+    	<li>link to IEC 62386-102 error bits has been clarified;</li>
+    	<li>the following commands have been deleted:</li>
+    </ol>
 
-    	fast fade time has been redefined;
-    	short circuit and open circuit have been deleted;
-    	physical selection has been deleted;
-    	dimming curve selection has been moved to a separate part;
-    	load increase, load decrease and reference measurement have been moved to a separate part;
-    	thermal gear and lamp protection have been moved to separate parts;
-    	LED module integrated has been moved to a separate part;
-    	link to IEC 62386-102 error bits has been clarified;
-    	the following commands have been deleted:
-
-
-
-    	ENABLE CURRENT PROTECTOR
-    	DISABLE CURRENT PROTECTOR
-    	QUERY POSSIBLE OPERATING MODES
-    	QUERY SHORT CIRCUIT
-    	QUERY OPEN CIRCUIT
-    	QUERY CURRENT PROTECTOR ACTIVE
-    	QUERY CURRENT PROTECTOR ENABLED
-    	QUERY OPERATING MODE
+    <ul>
+    	<li>ENABLE CURRENT PROTECTOR</li>
+    	<li>DISABLE CURRENT PROTECTOR</li>
+    	<li>QUERY POSSIBLE OPERATING MODES</li>
+    	<li>QUERY SHORT CIRCUIT</li>
+    	<li>QUERY OPEN CIRCUIT</li>
+    	<li>QUERY CURRENT PROTECTOR ACTIVE</li>
+    	<li>QUERY CURRENT PROTECTOR ENABLED</li>
+    	<li>QUERY OPERATING MODE</li>
+    </ul>
 - language: fr
   script: Latn
-  content: |
+  content: |-
     L’IEC 62386-207:2018 spécifie un système à bus pour la commande par des signaux numériques des appareils d'éclairage électroniques conformes aux exigences de l'IEC 61347 (toutes les parties), en ajoutant les alimentations en courant continu.<br/>
     Cette deuxième édition annule et remplace la première édition parue en 2009. Cette édition constitue une révision technique.<br/>
     Cette édition inclut les modifications techniques majeures suivantes par rapport à l'édition précédente:
+    <ol style="list-style-type:lower-alpha">
+    	<li>le temps de variation rapide a été redéfini;</li>
+    	<li>les courts-circuits et les circuits ouverts ont été supprimés;</li>
+    	<li>la sélection physique a été supprimée;</li>
+    	<li>la sélection de la courbe de gradation a été déplacée dans une autre partie;</li>
+    	<li>l’augmentation de charge, la chute de charge et le mesurage de référence ont été déplacés dans une autre partie;</li>
+    	<li>la protection thermique de l'appareillage et la protection thermique de la lampe ont été déplacées dans d’autres parties;</li>
+    	<li>les modules de LED intégrés ont été déplacés dans une autre partie;</li>
+    	<li>le lien avec les bits d’erreur décrits dans l’IEC 62386-102 a été clarifié;</li>
+    	<li>les commandes suivantes ont été supprimées:</li>
+    </ol>
 
-    	le temps de variation rapide a été redéfini;
-    	les courts-circuits et les circuits ouverts ont été supprimés;
-    	la sélection physique a été supprimée;
-    	la sélection de la courbe de gradation a été déplacée dans une autre partie;
-    	l’augmentation de charge, la chute de charge et le mesurage de référence ont été déplacés dans une autre partie;
-    	la protection thermique de l'appareillage et la protection thermique de la lampe ont été déplacées dans d’autres parties;
-    	les modules de LED intégrés ont été déplacés dans une autre partie;
-    	le lien avec les bits d’erreur décrits dans l’IEC 62386-102 a été clarifié;
-    	les commandes suivantes ont été supprimées:
-
-
-
-    	ENABLE CURRENT PROTECTOR
-    	DISABLE CURRENT PROTECTOR
-    	QUERY POSSIBLE OPERATING MODES
-    	QUERY SHORT CIRCUIT
-    	QUERY OPEN CIRCUIT
-    	QUERY CURRENT PROTECTOR ACTIVE
-    	QUERY CURRENT PROTECTOR ENABLED
-    	QUERY OPERATING MODE
+    <ul>
+    	<li>ENABLE CURRENT PROTECTOR</li>
+    	<li>DISABLE CURRENT PROTECTOR</li>
+    	<li>QUERY POSSIBLE OPERATING MODES</li>
+    	<li>QUERY SHORT CIRCUIT</li>
+    	<li>QUERY OPEN CIRCUIT</li>
+    	<li>QUERY CURRENT PROTECTOR ACTIVE</li>
+    	<li>QUERY CURRENT PROTECTOR ENABLED</li>
+    	<li>QUERY OPERATING MODE</li>
+    </ul>
 status:
   stage:
     abbreviation: PPUB
