@@ -42,13 +42,15 @@ docidentifier:
 - content: IEC 60546-2:2010
   type: IEC
   primary: true
-- content: 'urn:iec:std:iec:60546-2:2010:::'
+- content: 'urn:iec:std:iec:60546-2:2010-07:::'
   type: URN
 date:
 - type: published
   at: '2010-07-12'
 - type: stable-until
   at: '2026-12-01'
+- type: obsoleted
+  at: '2026-12-02'
 contributor:
 - role:
   - type: publisher
@@ -95,17 +97,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "IEC 60546-2:2010 applies to pneumatic and electrical industrial-process
+  content: IEC 60546-2:2010 applies to pneumatic and electrical industrial-process
     controllers using analogue signals which are in accordance with IEC 60381-1 and
     IEC 60381-2. The provisions of this standard are applicable in principle to controllers
     having different, but continuous signals. It provides technical guidance for inspection
     and routine testing of controllers, for instance, as acceptance tests or after
-    repair. For a full evaluation, \nIEC 60546-1 should be used. Quantitative criteria
+    repair. For a full evaluation, IEC 60546-1 should be used. Quantitative criteria
     for acceptable performance are established by agreement between manufacturer and
     user. The requirements of this standard are effective when agreed upon by the
     manufacturer and the user. This second edition cancels and replaces the first
     edition, published in 1987. It constitutes a minor technical revision made to
-    bring some terms, measurement units and references up to date."
+    bring some terms, measurement units and references up to date.
 - language: fr
   script: Latn
   content: La CEI 60546-2:2010 s'applique aux régulateurs pneumatiques et électriques
@@ -123,9 +125,9 @@ abstract:
     termes, certaines unités de mesure et certaines références.
 status:
   stage:
-    content: '60'
+    content: '95'
   substage:
-    content: '60'
+    content: '99'
 copyright:
 - from: '2010'
   owner:
@@ -156,6 +158,6 @@ ext:
     project_number:
       content: '16181'
   stagename:
-    abbreviation: PUBLISHED
-    content: PUBLISHED
+    abbreviation: WITHDRAWN
+    content: WITHDRAWN
   price_code: iec:D

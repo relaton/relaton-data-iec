@@ -61416,6 +61416,14 @@
     publisher: ISO
     copublishers:
     - IEC
+    number: '29183'
+    year: '2026'
+  :file: data/iso-iec-29183-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
+    copublishers:
+    - IEC
     number: '29184'
     year: '2020'
   :file: data/iso-iec-29184-2020.yaml
@@ -66934,6 +66942,15 @@
     publisher: ISO
     copublishers:
     - IEC
+    number: '42119'
+    part: '3'
+    year: '2026'
+  :file: data/iso-iec-ts-42119-3-2026.yaml
+- :id:
+    _type: pubid:iec:technical-specification
+    publisher: ISO
+    copublishers:
+    - IEC
     number: '4213'
     year: '2022'
   :file: data/iso-iec-ts-4213-2022.yaml
@@ -67840,6 +67857,14 @@
     number: '5962'
     year: '2021'
   :file: data/iso-iec-5962-2021.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
+    copublishers:
+    - IEC
+    number: '5962'
+    year: '2026'
+  :file: data/iso-iec-5962-2026.yaml
 - :id:
     _type: pubid:iec:international-standard
     publisher: ISO
@@ -140593,6 +140618,47 @@
   :file: data/iec-60335-2-99-2021+amd1-2025-csv.yaml
 - :id:
     _type: pubid:iec:international-standard
+    number: '60335'
+    part: '2'
+    subpart: '9'
+    year: '2026'
+  :file: data/iec-60335-2-9-2026.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '9'
+      year: '2026'
+    vap:
+    - CMV
+  :file: data/iec-60335-2-9-2026-cmv.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '9'
+      year: '2026'
+    vap:
+    - EXV
+  :file: data/iec-60335-2-9-2026-exv.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:international-standard
+      number: '60335'
+      part: '2'
+      subpart: '9'
+      year: '2026'
+    vap:
+    - EXV
+    - CMV
+  :file: data/iec-60335-2-9-2026-exv-cmv.yaml
+- :id:
+    _type: pubid:iec:international-standard
     number: '60336'
     year: '1970'
   :file: data/iec-60336-1970.yaml
@@ -167929,6 +167995,13 @@
     subpart: '93'
     year: '2026'
   :file: data/iec-60601-2-93-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60601'
+    part: '2'
+    subpart: '44'
+    year: '2026'
+  :file: data/iec-60601-2-44-2026.yaml
 - :id:
     _type: pubid:iec:amendment
     number: '1'
