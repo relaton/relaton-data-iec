@@ -1,0 +1,160 @@
+---
+id: ISOIEC2179422026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Plenoptic image coding system (JPEG Pleno)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Light field coding'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Plenoptic image coding system (JPEG Pleno) -
+    Part 2: Light field coding'
+  type: main
+- language: fr
+  script: Latn
+  content: Technologies de l'information
+  type: title-intro
+- language: fr
+  script: Latn
+  content: Système de codage d'images plénoptiques (JPEG Pleno)
+  type: title-main
+- language: fr
+  script: Latn
+  content: 'Partie 2: Codages des champs de lumière'
+  type: title-part
+- language: fr
+  script: Latn
+  content: 'Technologies de l''information - Système de codage d''images plénoptiques
+    (JPEG Pleno) - Partie 2: Codages des champs de lumière'
+  type: main
+source:
+- type: src
+  content: https://webstore.iec.ch/publication/118358
+docidentifier:
+- content: ISO/IEC 21794-2:2026
+  type: IEC
+  primary: true
+- content: 'urn:iec:std:iso-iec:21794-2:2026-12:::'
+  type: URN
+date:
+- type: published
+  at: '2026-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - type: org
+      content: www.iso.org
+    name:
+    - language: en
+      script: Latn
+      content: International Organization for Standardization
+    abbreviation:
+      language: en
+      script: Latn
+      content: ISO
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - type: org
+      content: www.iec.ch
+    name:
+    - language: en
+      script: Latn
+      content: International Electrotechnical Commission
+    abbreviation:
+      language: en
+      script: Latn
+      content: IEC
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: International Electrotechnical Commission
+    subdivision:
+    - name:
+      - language: en
+        script: Latn
+        content: ISO/IEC JTC 1/SC 29
+      identifier:
+      - content: '1'
+      type: technical-committee
+    abbreviation:
+      language: en
+      script: Latn
+      content: IEC
+edition:
+  content: '2'
+language:
+- en
+- fr
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies a coded codestream format for storage of light field modalities as well as associated metadata descriptors that are light field modality specific. This document also provides information on the encoding tools.</p>
+    <p>This document specifies three coding modes: the 4D transform mode, the 4D prediction mode and the slanted 4D transform mode. The 4D prediction mode is efficient for light fields of all baselines but depends on the availability of accurate depth information. The 4D transform mode, although not relying on any sort of depth information, is only efficient for coding narrow baseline light fields. The Slanted 4D transform mode, based on 4D transformations, is efficient for light fields with both narrow and wide baselines and does not rely on the availability of depth information.</p>
+status:
+  stage:
+    content: '60'
+  substage:
+    content: '60'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - type: org
+        content: www.iso.org
+      name:
+      - language: en
+        script: Latn
+        content: International Organization for Standardization
+      abbreviation:
+        language: en
+        script: Latn
+        content: ISO
+  - organization:
+      uri:
+      - type: org
+        content: www.iec.ch
+      name:
+      - language: en
+        script: Latn
+        content: International Electrotechnical Commission
+      abbreviation:
+        language: en
+        script: Latn
+        content: IEC
+place:
+- city: Geneva
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: international-standard
+  flavor: iec
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  stagename:
+    abbreviation: PUBLISHED
+    content: PUBLISHED
+  price_code: iso:H

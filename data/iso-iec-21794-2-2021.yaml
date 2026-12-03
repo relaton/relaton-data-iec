@@ -29,11 +29,13 @@ docidentifier:
 - content: ISO/IEC 21794-2:2021
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:21794-2:2021:::'
+- content: 'urn:iec:std:iso-iec:21794-2:2021-04:::'
   type: URN
 date:
 - type: published
   at: '2021-04-08'
+- type: obsoleted
+  at: '2026-12-02'
 contributor:
 - role:
   - type: publisher
@@ -93,14 +95,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This document specifies a coded codestream format for storage of light
-    field modalities as well as associated metadata descriptors that are light field
-    modality specific. This document also provides information on the encoding tools.</p>"
+  content: "<p>This document specifies a coded codestream format for storage of light field modalities as well as associated metadata descriptors that are light field modality specific. This document also provides information on the encoding tools.</p>"
 status:
   stage:
-    content: '60'
+    content: '95'
   substage:
-    content: '60'
+    content: '99'
 copyright:
 - from: '2021'
   owner:
@@ -139,6 +139,6 @@ ext:
   - code: 35.040.30
     text: Coding of graphical and photographical information
   stagename:
-    abbreviation: PUBLISHED
-    content: PUBLISHED
-  price_code: iso:H
+    abbreviation: REVISED
+    content: REVISED
+  price_code: iso:B
