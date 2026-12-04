@@ -24,13 +24,13 @@ docidentifier:
 - content: IEC TR 61292-3:2020
   type: IEC
   primary: true
-- content: 'urn:iec:std:iec:61292-3:2020:tr::'
+- content: 'urn:iec:std:iec:61292-3:2020-03:tr::'
   type: URN
 date:
 - type: published
   at: '2020-03-25'
 - type: stable-until
-  at: '2028-12-31'
+  at: '2030-12-31'
 contributor:
 - role:
   - type: publisher
@@ -76,17 +76,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "IEC TR 61292-3:2020 which is a Technical Report, establishes the classification
-    of optical amplifiers (OAs). It also includes a brief description of each amplifier,
-    its general properties, performance, configurations and applications. This second
-    edition cancels and replaces the first edition published in 2003. This edition
-    constitutes a technical revision. This edition includes the following significant
-    technical changes with respect to the previous edition:\n\n\tdocument architecture
-    now focuses on EDFA, FRA and SOA;\n\tthe description of PDFA and TDFA has been
-    moved to the annexes;\n\tthe EDWA description has been deleted;\n\tinformation
-    on single channel amplification, multi-channel amplification, configuration and
-    control method for EDFA, FRA and SOA has been added;\n\tinformation on future
-    amplifiers, arrayed amplifiers and SDM amplifiers has been added.\n"
+  content: |-
+    IEC TR 61292-3:2020 which is a Technical Report, establishes the classification of optical amplifiers (OAs). It also includes a brief description of each amplifier, its general properties, performance, configurations and applications. This second edition cancels and replaces the first edition published in 2003. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:
+    <ol style="list-style-type:lower-alpha">
+    	<li>document architecture now focuses on EDFA, FRA and SOA;</li>
+    	<li>the description of PDFA and TDFA has been moved to the annexes;</li>
+    	<li>the EDWA description has been deleted;</li>
+    	<li>information on single channel amplification, multi-channel amplification, configuration and control method for EDFA, FRA and SOA has been added;</li>
+    	<li>information on future amplifiers, arrayed amplifiers and SDM amplifiers has been added.</li>
+    </ol>
 status:
   stage:
     content: '60'
