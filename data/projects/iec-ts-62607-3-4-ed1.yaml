@@ -76,6 +76,20 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC TS 62607-3-4:2027, which is a Technical Specification, establishes a standardized method to determine the key control characteristic<br/>
+    • luminance<br/>
+    for quantum dot enabled light emitting diodes (QLEDs) by<br/>
+    • integrating sphere with Si photodetector for bottom emission QLED devices,<br/>
+    • spectroradiometer for top emission QLED devices - the same measurement method as top emission organic light emitting diode (OLED) devices.<br/>
+    Top emission devices use a spectroradiometer to record light intensity and spectrum directly. Bottom emission devices employ an integrating sphere with a Si photodetector to measure light transmitted through the indium tin oxide (ITO) substrate.<br/>
+    • Luminance measurements during the prototype development phase ensure that the QLED displays meet specific brightness and colour uniformity standards.<br/>
+    • Regular luminance testing in the production line helps detect deviations from design specifications, ensuring consistent quality in mass-produced QLED screens.<br/>
+    • Luminance data are used to evaluate new materials or structures in QLED technology, aiding in the development of more efficient and high-quality displays.<br/>
+    • Calibration of the photodetector when measuring with an integrating sphere ensures accurate and reliable luminance readings of QLED devices.
 status:
   stage:
     abbreviation: RDTS
@@ -88,3 +102,6 @@ ext:
   doctype:
     content: technical-specification
   flavor: iec
+  ics:
+  - code: '07.120'
+    text: Nanotechnologies
