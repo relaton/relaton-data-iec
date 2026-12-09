@@ -48,13 +48,15 @@ docidentifier:
 - content: IEC 60544-4:2003
   type: IEC
   primary: true
-- content: 'urn:iec:std:iec:60544-4:2003:::'
+- content: 'urn:iec:std:iec:60544-4:2003-07:::'
   type: URN
 date:
 - type: published
   at: '2003-07-11'
 - type: stable-until
-  at: '2026-12-31'
+  at: '2026-12-07'
+- type: obsoleted
+  at: '2026-12-07'
 contributor:
 - role:
   - type: publisher
@@ -101,20 +103,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Provides a classification system that serves as a guide for the selection
-    and indexing of insulating materials intended to serve in the radiation environment
-    of nuclear reactor facilities, reactor fuel-processing facilities, irradiation
-    facilities, particle accelerators, and X-ray apparatus.\nThe classification system
-    provides a set of parameters defining the utility of the three types of polymeric
-    materials (rigid plastics, flexible plastics, elastomers) for use in devices which
-    are exposed to ionizing radiation. \nThis part of IEC 60544 forms the basis for
-    a quantitative statement of the suitability of such materials for radiation environments
-    and therefore provides a guide for material specifications and for procurement
-    agreements between suppliers and users. \nThe purpose of the revision was to bring
-    Part 4 in line with the revision of Part 1 (1994) and Part 2 (1991), in particular
-    the fact that Part 3 has been incorporated in Part 2. This concerns mainly all
-    the cross-references (which were wrong in the previous edition), and therefore
-    the main changes were editorial."
+  content: "Provides a classification system that serves as a guide for the selection and indexing of insulating materials intended to serve in the radiation environment of nuclear reactor facilities, reactor fuel-processing facilities, irradiation facilities, particle accelerators, and X-ray apparatus.\nThe classification system provides a set of parameters defining the utility of the three types of polymeric materials (rigid plastics, flexible plastics, elastomers) for use in devices which are exposed to ionizing radiation. \nThis part of IEC 60544 forms the basis for a quantitative statement of the suitability of such materials for radiation environments and therefore provides a guide for material specifications and for procurement agreements between suppliers and users. \nThe purpose of the revision was to bring Part 4 in line with the revision of Part 1 (1994) and Part 2 (1991), in particular the fact that Part 3 has been incorporated in Part 2. This concerns mainly all the cross-references (which were wrong in the previous edition), and therefore the main changes were editorial."
 - language: fr
   script: Latn
   content: |-
@@ -124,9 +113,9 @@ abstract:
     La raison de la révision était d'aligner la partie 4 avec la révision de la partie 1 (1994) et la partie 2 (1991),et en particulier le fait que la partie 3 a été incluse dans la seconde édition de la publication de la partie 2. Cela concerne surtout les références (qui sont incorrectes dans la version précédente); en conséquent les principaux changements sont éditoriaux.
 status:
   stage:
-    content: '60'
+    content: '95'
   substage:
-    content: '60'
+    content: '99'
 copyright:
 - from: '2003'
   owner:
@@ -159,6 +148,6 @@ ext:
     project_number:
       content: '10869'
   stagename:
-    abbreviation: PUBLISHED
-    content: PUBLISHED
+    abbreviation: REVISED
+    content: REVISED
   price_code: iec:C

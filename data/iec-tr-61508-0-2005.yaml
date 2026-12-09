@@ -43,13 +43,15 @@ docidentifier:
 - content: IEC TR 61508-0:2005
   type: IEC
   primary: true
-- content: 'urn:iec:std:iec:61508-0:2005:tr::'
+- content: 'urn:iec:std:iec:61508-0:2005-01:tr::'
   type: URN
 date:
 - type: published
   at: '2005-01-20'
 - type: stable-until
   at: '2027-12-31'
+- type: obsoleted
+  at: '2026-12-07'
 contributor:
 - role:
   - type: publisher
@@ -97,17 +99,17 @@ abstract:
 - language: en
   script: Latn
   content: IEC/TR 61508-0:2005 introduces the concept of functional safety and gives
-    an overview of the IEC 61508 series.<strong> This report is to be read in conjunction
-    with the first edition of the IEC 61508 series of standards only!</strong>
+    an overview of the IEC 61508 series. This report is to be read in conjunction
+    with the first edition of the IEC 61508 series of standards only!
 - language: fr
   script: Latn
   content: introduit le concept de sécurité fonctionnelle et donne une vue d'ensemble
     de la série CEI 61508.
 status:
   stage:
-    content: '60'
+    content: '95'
   substage:
-    content: '60'
+    content: '99'
 copyright:
 - from: '2005'
   owner:
@@ -142,6 +144,6 @@ ext:
     project_number:
       content: '10993'
   stagename:
-    abbreviation: PUBLISHED
-    content: PUBLISHED
+    abbreviation: WITHDRAWN
+    content: WITHDRAWN
   price_code: iec:E
