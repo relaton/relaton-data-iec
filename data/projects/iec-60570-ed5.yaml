@@ -11,20 +11,28 @@ title:
   script: Latn
   content: Electrical supply track systems for luminaires
   type: main
+- language: fr
+  script: Latn
+  content: Systèmes d'alimentation électrique par rail pour luminaires
+  type: title-main
+- language: fr
+  script: Latn
+  content: Systèmes d'alimentation électrique par rail pour luminaires
+  type: main
 source:
 - type: src
-  content: https://webstore.iec.ch/publication/17967
+  content: https://webstore.iec.ch/publication/125094
 docidentifier:
 - content: IEC 60570 ED5
   type: IEC
   primary: true
-- content: iec:proj:17967
+- content: iec:proj:125094
   type: URN
 date:
 - type: created
-  at: '2009-08-26'
+  at: '2024-04-12'
 - type: forecast
-  at: '2012-10-14'
+  at: '2028-02-28'
 contributor:
 - role:
   - type: publisher
@@ -63,12 +71,13 @@ edition:
   content: '5'
 language:
 - en
+- fr
 script:
 - Latn
 status:
   stage:
-    abbreviation: DEL
-    content: '10.98'
+    abbreviation: AFDIS
+    content: '40.99'
   iteration: '1'
 relation:
 - type: related
@@ -99,3 +108,8 @@ ext:
   doctype:
     content: international-standard
   flavor: iec
+  ics:
+  - code: 29.140.40
+    text: Luminaires
+  - code: 29.120.20
+    text: Connecting devices

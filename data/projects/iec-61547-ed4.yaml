@@ -83,6 +83,21 @@ language:
 - fr
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61547:2026, which deals with electromagnetic immunity requirements, applies to lighting equipment which is within the scope of IEC Technical Committee 34, including equipment such as lamps, luminaires, controlgear for light sources, and end-user replaceable modules like non-integrated and semi-integrated LED lamps and LED modules.<br/>
+    Lighting equipment with a wireless control function are also within the scope of this document. However, the test is limited to the control of the lighting function only. Radio properties like frequency stability or spurious emissions are not assessed.<br/>
+    Also included in the scope of this document is lighting equipment that interfaces with systems or installations other than common power supply networks.<br/>
+    This fourth edition cancels and replaces the third edition published in 2020. This edition constitutes a technical revision.<br/>
+    This edition includes the following significant technical changes with respect to the previous edition:<br/>
+    a) the assessment of performance has been split into illuminance performance and control functionality performance;<br/>
+    b) the test frequency range for radio frequency electromagnetic fields has been increased to 6 GHz;<br/>
+    c) the test level for fast transients for DC power ports has been increased;<br/>
+    d) new test requirements added for load ports for the injected currents test;<br/>
+    e) new test requirements added for DC power ports and signal ports for the surge test;<br/>
+    f) new test requirements added for the voltage dips and voltage short interruption tests for AC power ports.
 status:
   stage:
     abbreviation: RFDIS
