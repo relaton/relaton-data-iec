@@ -102,7 +102,7 @@ abstract:
 - language: fr
   script: Latn
   content: |-
-    IEC TS 60079-46:2017 spécifie les exigences relatives à la conception, à la construction, à l’assemblage, aux essais, aux inspections, au marquage, à la documentation et à l’évaluation des assemblages d’appareils destinés à être utilisés en atmosphères explosives, sous la responsabilité du fabricant de l’assemblage d’appareils. <br/>
+    IEC TS 60079-46:2017 spécifie les exigences relatives à la conception, à la construction, à l’assemblage, aux essais, aux inspections, au marquage, à la documentation et à l’évaluation des assemblages d’appareils destinés à être utilisés en atmosphères explosives, sous la responsabilité du fabricant de l’assemblage d’appareils.<br/>
     Les exigences du présent document s’appliquent aux éléments individuels conformément aux séries IEC 60079 ou ISO 80079 qui composent l’assemblage et qui disposent de certificats individuels. Ces éléments individuels sont ensuite intégrés en tant que partie de l’assemblage d’appareils. Sont également incluses des exigences concernant des aspects de l’assemblage qui peuvent aller au-delà des certificats des éléments individuels formant l’assemblage.<br/>
     Le domaine d’application du présent document inclut l’évaluation des exigences supplémentaires applicables aux assemblages pour des emplacements dangereux et n'inclut pas d’exigences pour les emplacements non dangereux. Il est supposé que la conformité à d’autres exigences électriques ou mécaniques applicables pour des emplacements non dangereux sera vérifiée par la même partie ou par une autre partie, en complément des exigences du présent document.<br/>
     Le présent document ne s’applique pas:<br/>
@@ -117,8 +117,8 @@ abstract:
     La spécification est destinée uniquement à assurer la validation de la fourniture initiale d'un assemblage.
 status:
   stage:
-    abbreviation: PPUB
-    content: '60.60'
+    abbreviation: DELPUB
+    content: '99.60'
   iteration: '1'
 copyright:
 - from: '2017'
@@ -137,6 +137,13 @@ copyright:
         content: IEC
 relation:
 - type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: iec:proj:107159
+    docidentifier:
+    - content: iec:proj:107159
+      type: URN
+- type: updatedBy
   bibitem:
     formattedref:
       content: iec:proj:107159

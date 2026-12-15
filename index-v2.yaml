@@ -22,6 +22,30 @@
     - CSV
   :file: data/iec-ca-01-2020-csv.yaml
 - :id:
+    _type: pubid:iec:international-standard
+    publisher: IEC ACEE
+    number: '01'
+    year: '2018'
+  :file: data/iec-acee-01-2018.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: IEC WT
+    number: '01'
+    year: '2001'
+  :file: data/iec-wt-01-2001.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: IEC ACEE
+    number: '02'
+    year: '2018'
+  :file: data/iec-acee-02-2018.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: IEC ACEE
+    number: '03'
+    year: '2020'
+  :file: data/iec-acee-03-2020.yaml
+- :id:
     _type: pubid:iec:amendment
     publisher: CISPR
     number: '1'
@@ -59165,6 +59189,15 @@
 - :id:
     _type: pubid:iec:international-standard
     publisher: ISO
+    copublishers:
+    - IEC
+    number: '28033'
+    part: '4'
+    year: '2026'
+  :file: data/iso-iec-28033-4-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
     number: '28219'
     year: '2026'
   :file: data/iso-28219-2026.yaml
@@ -84906,6 +84939,12 @@
     vap:
     - CSV
   :file: data/iec-ts-60079-32-1-2013+amd1-2017-csv.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60079'
+    part: '46'
+    year: '2026'
+  :file: data/iec-60079-46-2026.yaml
 - :id:
     _type: pubid:iec:corrigendum
     number: '1'
@@ -255233,6 +255272,17 @@
     - CSV
   :file: data/iec-61755-3-6-2006+amd1-2012-csv.yaml
 - :id:
+    _type: pubid:iec:corrigendum
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '61755'
+      part: '3'
+      subpart: '2'
+      year: '2024'
+  :file: data/iec-61755-3-2-2024-cor1-2026.yaml
+- :id:
     _type: pubid:iec:international-standard
     number: '61756'
     part: '1'
@@ -308047,6 +308097,11 @@
   :file: data/iec-63506-2026.yaml
 - :id:
     _type: pubid:iec:international-standard
+    number: '63507'
+    year: '2026'
+  :file: data/iec-63507-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
     number: '63508'
     year: '2026'
   :file: data/iec-63508-2026.yaml
@@ -313351,6 +313406,12 @@
     part: '101'
     year: '2025'
   :file: data/iso-ts-81346-101-2025.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '81346'
+    part: '2'
+    year: '2026'
+  :file: data/iec-81346-2-2026.yaml
 - :id:
     _type: pubid:iec:international-standard
     number: '81355'
