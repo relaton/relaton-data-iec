@@ -83,6 +83,13 @@ language:
 - fr
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63405-2026 is applicable to the measurement of capacitance and dielectric loss at power frequency for electrical apparatus, components, or systems, with the highest voltage for equipment Um above 1 kV.<br/>
+    <br/>
+    IEC 63405 has been prepared by IEC technical committee 42: High-voltage and high-current test techniques. It is an International Standard.
 status:
   stage:
     abbreviation: RFDIS
@@ -95,3 +102,6 @@ ext:
   doctype:
     content: international-standard
   flavor: iec
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities

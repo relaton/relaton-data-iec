@@ -31,7 +31,7 @@ date:
 - type: published
   at: '2020-05-13'
 - type: stable-until
-  at: '2026-12-31'
+  at: '2028-12-31'
 contributor:
 - role:
   - type: publisher
@@ -77,7 +77,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC 62384:2020 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC 62384:2020 specifies performance requirements for electronic controlgear for use on DC or AC supplies up to 1 000 V (alternating current at 50 Hz or 60 Hz) and with an output frequency which can deviate from the supply frequency, associated with LED modules according to IEC 62031. Controlgear for LED modules specified in this document are designed to provide constant voltage or current. Deviations from the pure voltage and current types do not exclude the gear from this document. This second edition cancels and replaces the first edition published in 2006 and Amendment 1:2009. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:<br/>
     - scope extension (direct current from 250 V to 1 000 V);<br/>
@@ -85,7 +85,8 @@ abstract:
     - deletion of audio frequency requirements;<br/>
     - selection of current test circuit by module capacitance (instead of selecting by having or not having logic circuitry) plus test circuit setup changes.</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '60'
@@ -126,4 +127,3 @@ ext:
     abbreviation: PUBLISHED
     content: PUBLISHED
   price_code: iec:RN
-...

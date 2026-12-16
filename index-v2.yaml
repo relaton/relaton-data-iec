@@ -46241,6 +46241,15 @@
     copublishers:
     - IEC
     - IEEE
+    number: '21840'
+    year: '2026'
+  :file: data/iso-iec-ieee-21840-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
+    copublishers:
+    - IEC
+    - IEEE
     number: '21841'
     year: '2019'
   :file: data/iso-iec-ieee-21841-2019.yaml
@@ -210815,6 +210824,22 @@
     part: '5'
     year: '1994'
   :file: data/iec-60951-5-1994.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60951'
+    part: '2'
+    year: '2026'
+  :file: data/iec-60951-2-2026.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:international-standard
+      number: '60951'
+      part: '2'
+      year: '2026'
+    vap:
+    - RLV
+  :file: data/iec-60951-2-2026-rlv.yaml
 - :id:
     _type: pubid:iec:international-standard
     number: '60952'
