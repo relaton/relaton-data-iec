@@ -240717,6 +240717,41 @@
     - CSV
   :file: data/iec-61300-3-7-2021+amd1-2025-csv.yaml
 - :id:
+    _type: pubid:iec:amendment
+    number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '61300'
+      part: '2'
+      subpart: '9'
+      year: '2017'
+  :file: data/iec-61300-2-9-2017-amd1-2026.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:iec:international-standard
+          number: '61300'
+          part: '2'
+          subpart: '9'
+          year: '2017'
+      identifiers:
+      - _type: pubid:iec:international-standard
+        number: '61300'
+        part: '2'
+        subpart: '9'
+        year: '2017'
+      - _type: pubid:iec:amendment
+        number: '1'
+        year: '2026'
+    vap:
+    - CSV
+  :file: data/iec-61300-2-9-2017+amd1-2026-csv.yaml
+- :id:
     _type: pubid:iec:international-standard
     number: '61301'
     year: '1994'
@@ -269027,6 +269062,12 @@
     part: '56'
     year: '2026'
   :file: data/iec-62047-56-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '62047'
+    part: '51'
+    year: '2026'
+  :file: data/iec-62047-51-2026.yaml
 - :id:
     _type: pubid:iec:technical-report
     number: '62048'
