@@ -35025,6 +35025,14 @@
     publisher: ISO
     copublishers:
     - IEC
+    number: '17065'
+    year: '2026'
+  :file: data/iso-iec-17065-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
+    copublishers:
+    - IEC
     number: '17067'
     year: '2013'
   :file: data/iso-iec-17067-2013.yaml
@@ -53960,6 +53968,14 @@
     number: '24372'
     year: '2021'
   :file: data/iso-iec-tr-24372-2021.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
+    copublishers:
+    - IEC
+    number: '24383'
+    year: '2026'
+  :file: data/iso-iec-24383-2026.yaml
 - :id:
     _type: pubid:iec:international-standard
     publisher: ISO
@@ -301555,6 +301571,26 @@
     number: '62920'
     year: '2026'
   :file: data/iec-62920-2026.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:iec:international-standard
+          number: '62920'
+          year: '2017'
+      identifiers:
+      - _type: pubid:iec:international-standard
+        number: '62920'
+        year: '2017'
+      - _type: pubid:iec:amendment
+        number: '1'
+        year: '2021'
+    vap:
+    - CSV
+  :file: data/iec-62920-2017+amd1-2021-csv.yaml
 - :id:
     _type: pubid:iec:technical-report
     number: '62921'
