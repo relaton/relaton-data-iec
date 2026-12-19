@@ -82,6 +82,27 @@ language:
 - fr
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62040-1 ED3, which is a product standard, applies to movable, stationary, fixed, modular or built-in UPS for use in low-voltage distribution systems, which are intended to be installed in an area accessible by an ordinary person or in a restricted access area, and which deliver fixed frequency AC output voltage with port voltages not exceeding 1 000 V AC or 1 500 V DC and that include an energy storage device. It applies to pluggable and to permanently connected UPS, whether consisting of a system of interconnected units or of independent units, subject to installing, operating and maintaining the UPS in the manner prescribed by the manufacturer.<br/>
+    This document specifies requirements to ensure safety for the ordinary person who comes into contact with the UPS and, where specifically stated, for the skilled person. The objective is to reduce risks of fire, electric shock, thermal, energy and mechanical hazards during use and operation and, where applicable and specifically stated, during service and maintenance.<br/>
+    This document is harmonized with the applicable parts of the group safety publication IEC 62477-1:2022 for power electronic converter systems and contains additional requirements relevant to UPS.<br/>
+    This edition includes the following significant technical changes with respect to the previous edition:<br/>
+    a) the reference document has been changed from IEC 62477-1:2012 to IEC 62477-1:2022;<br/>
+    b) 4.4.7.1.7, 4.4.7.2.2, 4.4.7.7, 4.6.5, 4.7, 4.8.101, 4.10 and 4.11.101 in IEC 62040-1:2017 have been aligned with IEC 62477-1:2022;<br/>
+    c) protective bonding has been reinstated from IEC 62040-1:2008 in 4.4.4.2.101;<br/>
+    d) AC input current updated in 4.3.101;<br/>
+    e) touch current limits updated in 4.4.5.5;<br/>
+    f) capacitor discharge updated in 4.4.9;<br/>
+    g) components within a circuit representing a fire hazard updated in 4.6.2.2;<br/>
+    h) temperature limits for magnetics updated in 4.6.4.2;<br/>
+    i) free-fall on to a surface during handling added in 4.9;<br/>
+    j) requirements for lithium ion batteries added in 4.102.8;<br/>
+    k) DC voltage test of battery case (type test) added in 5.2.3.4.101;<br/>
+    l) phase displacement test updated in 5.2.4.102.2;<br/>
+    m) package labelling when shipping batteries updated in Clause DD.3.
 status:
   stage:
     abbreviation: RFDIS

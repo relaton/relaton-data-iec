@@ -57418,6 +57418,14 @@
     publisher: ISO
     copublishers:
     - IEC
+    number: '26450'
+    year: '2026'
+  :file: data/iso-iec-26450-2026.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    publisher: ISO
+    copublishers:
+    - IEC
     number: '26451'
     year: '2026'
   :file: data/iso-iec-26451-2026.yaml
@@ -183887,6 +183895,38 @@
 - :id:
     _type: pubid:iec:amendment
     number: '1'
+    year: '2026'
+    base:
+      _type: pubid:iec:international-standard
+      number: '60730'
+      part: '1'
+      year: '2022'
+  :file: data/iec-60730-1-2022-amd1-2026.yaml
+- :id:
+    _type: pubid:iec:vap-identifier
+    base:
+      _type: pubid:iec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:iec:international-standard
+          number: '60730'
+          part: '1'
+          year: '2022'
+      identifiers:
+      - _type: pubid:iec:international-standard
+        number: '60730'
+        part: '1'
+        year: '2022'
+      - _type: pubid:iec:amendment
+        number: '1'
+        year: '2026'
+    vap:
+    - CSV
+  :file: data/iec-60730-1-2022+amd1-2026-csv.yaml
+- :id:
+    _type: pubid:iec:amendment
+    number: '1'
     year: '1987'
     base:
       _type: pubid:iec:international-standard
@@ -188001,6 +188041,13 @@
     vap:
     - CSV
   :file: data/iec-60747-9-1998+amd1-2001-csv.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '60747'
+    part: '5'
+    subpart: '19'
+    year: '2026'
+  :file: data/iec-60747-5-19-2026.yaml
 - :id:
     _type: pubid:iec:amendment
     number: '1'
@@ -308703,6 +308750,12 @@
     year: '2025'
   :file: data/iec-63563-9-2025.yaml
 - :id:
+    _type: pubid:iec:international-standard
+    number: '63567'
+    part: '1'
+    year: '2026'
+  :file: data/iec-63567-1-2026.yaml
+- :id:
     _type: pubid:iec:technical-report
     number: '63571'
     year: '2025'
@@ -308791,6 +308844,11 @@
   :file: data/iec-63602-2026.yaml
 - :id:
     _type: pubid:iec:technical-report
+    number: '63604'
+    year: '2026'
+  :file: data/iec-tr-63604-2026.yaml
+- :id:
+    _type: pubid:iec:technical-report
     number: '63610'
     year: '2026'
   :file: data/iec-tr-63610-2026.yaml
@@ -308817,6 +308875,11 @@
     number: '63616'
     year: '2025'
   :file: data/iec-63616-2025.yaml
+- :id:
+    _type: pubid:iec:international-standard
+    number: '63620'
+    year: '2026'
+  :file: data/iec-63620-2026.yaml
 - :id:
     _type: pubid:iec:publicly-available-specification
     number: '63621'

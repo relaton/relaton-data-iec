@@ -5,11 +5,11 @@ type: standard
 title:
 - language: en
   script: Latn
-  content: Guidelines for evaluating DV/DT robustness of SIC power devices (Fast Track)
+  content: Guidelines for evaluating DV/DT robustness of SIC power devices
   type: title-main
 - language: en
   script: Latn
-  content: Guidelines for evaluating DV/DT robustness of SIC power devices (Fast Track)
+  content: Guidelines for evaluating DV/DT robustness of SIC power devices
   type: main
 source:
 - type: src
@@ -24,7 +24,7 @@ date:
 - type: created
   at: '2025-07-18'
 - type: forecast
-  at: '2027-05-26'
+  at: '2027-04-09'
 contributor:
 - role:
   - type: publisher
@@ -65,10 +65,18 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 63672 ED1 covers SiC-based power electronic conversion semiconductor (PECS) devices as SiC MOSFETs and Diodes.<br/>
+    This document provides stress procedures, general failure criteria and documentation guidelines such that the dv/dt robustness can be demonstrated, evaluated and documented. This document gives examples for test setups which can be used and the corresponding test conditions.<br/>
+    Additionally, criteria are explained under which device manufacturers can select an appropriate test setup.<br/>
+    Furthermore, for the evaluation the test setups are usually used under normal laboratory conditions. The usage of the test setups is not limited to specific environmental conditions like high humidity for instance. But it would have been taken to into account that additional failure modes like corrosion might be initiated.
 status:
   stage:
-    abbreviation: RFDIS
-    content: '50.00'
+    abbreviation: CFDIS
+    content: '50.20'
   iteration: '1'
 place:
 - city: Geneva
@@ -77,3 +85,6 @@ ext:
   doctype:
     content: international-standard
   flavor: iec
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general

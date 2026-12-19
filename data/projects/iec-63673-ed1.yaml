@@ -5,13 +5,11 @@ type: standard
 title:
 - language: en
   script: Latn
-  content: Guidelines for Gate Charge (Q<sub>G</sub>) test method for SIC MOSFET (Fast
-    Track)
+  content: Guidelines for Gate Charge (Q<sub>G</sub>) test method for SIC MOSFETs
   type: title-main
 - language: en
   script: Latn
-  content: Guidelines for Gate Charge (Q<sub>G</sub>) test method for SIC MOSFET (Fast
-    Track)
+  content: Guidelines for Gate Charge (Q<sub>G</sub>) test method for SIC MOSFETs
   type: main
 source:
 - type: src
@@ -67,6 +65,14 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    For SiC MOSFET, the gate-charge characteristic behaves differently from conventional silicon power MOSFETs. The most distinct point is the absence of a real Miller plateau. Due to short n-channels, which are typically used in SiC MOSFETs, practically a Miller "ramp" is measured. The standard QG extraction methods cannot be easily applied. Furthermore, the presence of a V<sub>GS,TH</sub> hysteresis makes it necessary to define clearly the starting gate voltage for QG measurement and extraction. IEC 63673 ED1 defines a Q<sub>GS,TOT</sub>, Q<sub>GD</sub> and Q<sub>GS,TH</sub> which can be extracted from a measured QG waveform.<br/>
+    The test and extraction method can be applied to the following:<br/>
+    a) N-Channel SiC MOSFET (vertical structure);<br/>
+    b) Wafer and package levels.
 status:
   stage:
     abbreviation: RFDIS
@@ -79,3 +85,6 @@ ext:
   doctype:
     content: international-standard
   flavor: iec
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
