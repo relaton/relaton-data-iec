@@ -9,12 +9,13 @@ title:
   type: title-main
 - language: en
   script: Latn
-  content: 'Part 31: Requirements and test methods for SPDs for photovoltaic installations'
+  content: 'Part 31: Surge protective devices connected to photovoltaic installations
+    -- Requirements and test methods'
   type: title-part
 - language: en
   script: Latn
-  content: 'Low-voltage surge protective devices - Part 31: Requirements and test
-    methods for SPDs for photovoltaic installations'
+  content: 'Low-voltage surge protective devices - Part 31: Surge protective devices
+    connected to photovoltaic installations -- Requirements and test methods'
   type: main
 - language: fr
   script: Latn
@@ -86,6 +87,26 @@ language:
 - fr
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 61643-31:2027 is applicable to devices for surge protection against indirect and direct effects of lightning or other transient overvoltages.<br/>
+    These devices are intended to be connected to the DC side of photovoltaic installations rated up to 1 500 V DC. Performance and safety requirements, tests and ratings are specified in this document. These devices contain at least one nonlinear component and are intended to limit surge voltages and divert surge currents.<br/>
+    SPDs complying with this document are exclusively dedicated to be installed on the DC side of photovoltaic generators and the DC side of PV inverters.<br/>
+    SPDs for PV systems with energy storage (e.g. batteries, capacitor banks) are not fully covered in this document and IEC 61643-41 applies in addition.<br/>
+    SPDs with separate input and output terminals that contain specific series impedance between these terminal(s) (so called two-port SPDs according to IEC 61643-01) are not covered in this document.<br/>
+    SPDs compliant with this document are designed to be permanently connected, where connection and disconnection of fixed SPDs can only be done using a tool. This document does not apply to portable SPDs.<br/>
+    NOTE 1 In general SPDs for PV applications do not contain a specific series impedance between the input/output terminals due to power efficiency considerations.<br/>
+    NOTE 2 Wherever reference is made to the electric power system or the power system within this document, this refers to the DC side of the photovoltaic installation.<br/>
+    This second edition cancels and replaces the first edition published in 2018. This edition constitutes a technical revision.<br/>
+    This edition includes the following significant technical changes with respect to the previous edition:<br/>
+    a) Specific requirements for SPDs for PV applications are now contained in this document, whereas the common requirements for all SPDs are now contained in IEC 61643-01;<br/>
+    b) Clarification on test application either to a complete SPD, to a "mode of protection", or to a complete "SPD assembly";<br/>
+    c) Additional measurement of voltage protection level on "combined modes of protection" between live conductors and PE;<br/>
+    d) Additional duty test for T1 and T2 SPDs with follow current to check variation of the follow current value at lower impulse currents;<br/>
+    e) Improved dielectric test requirements for the SPD's main circuits and added dielectric test requirements for "electrically separated circuits";<br/>
+    f) Additional clearance requirements for "electrically separated circuits".
 status:
   stage:
     abbreviation: RFDIS
