@@ -13,7 +13,8 @@ title:
   type: title-part
 - language: en
   script: Latn
-  content: 'High-voltage switchgear and controlgear - Part 3: Digital interfaces based on IEC 61850'
+  content: 'High-voltage switchgear and controlgear - Part 3: Digital interfaces based
+    on IEC 61850'
   type: main
 - language: fr
   script: Latn
@@ -25,7 +26,8 @@ title:
   type: title-part
 - language: fr
   script: Latn
-  content: 'Appareillage à haute tension - Partie 3: Interfaces numériques basées sur l''IEC 61850'
+  content: 'Appareillage à haute tension - Partie 3: Interfaces numériques basées
+    sur l''IEC 61850'
   type: main
 source:
 - type: src
@@ -82,6 +84,33 @@ language:
 - fr
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    IEC 62271-3: 2026 is applicable to high-voltage switchgear and controlgear for all rated voltage levels above 1 kV and assemblies thereof and specifies associated IEC 61850 interface with other parts of the power utility automation. Refer to Figure 2 for a graphical representation of the scope of this document. It also covers the related tests. This equipment for digital communication, replacing hardwired connection (e.g. metal parallel wiring), can be integrated into the high-voltage switchgear, controlgear, and assemblies thereof, or can be external equipment to provide compliance for existing switchgear and controlgear and assemblies thereof with the standards of the IEC 61850 series.<br/>
+    <br/>
+    IEC 62271-3: 2026 is a product standard based on the IEC 61850 series. It deals with all relevant aspects of switchgear and controlgear, and assemblies thereof with digital interfaces. In the context of this document the digital interfaces and the data model are according to IEC 61850 communication. The physical realization of a digital interface in the context of this document is not subject to this document; e.g. a digital interface can be a stand-alone unit or can be a built-in unit of any IED. IEDs, merging units, protection IED, and standalone binary input / output IEDs are outside the scope of this document. Binary input / output IED (BIOI) are covered by future IEC 60255-216-2.<br/>
+    <br/>
+    This third edition cancels and replaces the second edition published in 2015. This edition constitutes a technical revision.<br/>
+    This edition includes the following significant technical changes with respect to the previous edition:<br/>
+    a)    scope of this document is explained in more detail (subclauses 1.2 and 1.3);<br/>
+    b)    logical node classes, constructed classes, structure and descriptions (subclause 1.1) have been added;<br/>
+    c)    an update to the latest edition(s) of IEC 61850 series;<br/>
+    d)    an update of normative references;<br/>
+    e)    Annex C gives an additional simplified example for performance type testing;<br/>
+    f)    the definition of switchgear controller was improved (subclause 3.1.21);<br/>
+    g)    attributes of data model Namespace name and version (subclause 5.1) have been added;<br/>
+    h)    constructed class’s structure and descriptions are part of the Code Component of this IEC document (subclause 5.1);<br/>
+    i)    a way of treatment of three-position switches is introduced (Annex E);<br/>
+    j)    implementation of IEC 61850 interface (new subclause 6.7);<br/>
+    k)    Table B.2 - new data objects added to LN XCBR was replaced by Table 4 (subclause 5.2.2);<br/>
+    l)    Table B.3 - new data objects added to LN XSWI was replaced by Table 5 (subclause 5.2.3);<br/>
+    m)    Clause B.4 - presence conditions for application of new data objects was deleted and respective presence conditions were stated right away within respective subclause 5.2.2 and subclause 5.2.3;<br/>
+    n)    informative Annex F “Data model for circuit breaker” was added;<br/>
+    o)    informative Annex G “Data model for disconnectors” was added;<br/>
+    p)    normative Annex H "Compatibility of the different revisions of this document” was added.<br/>
+    This International Standard has the status of a product family standard.
 status:
   stage:
     abbreviation: RFDIS
