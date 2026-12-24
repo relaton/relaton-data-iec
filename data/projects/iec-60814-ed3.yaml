@@ -9,27 +9,49 @@ title:
   type: title-intro
 - language: en
   script: Latn
-  content: |-
-    Oil-impregnated paper and pressboard -
-    Determination of water by automatic coulometric Karl Fischer
-    titration
+  content: Oil-impregnated paper and pressboard
   type: title-main
 - language: en
   script: Latn
-  content: |-
-    Insulating liquids - Oil-impregnated paper and pressboard -
-    Determination of water by automatic coulometric Karl Fischer
-    titration
+  content: Determination of water by automatic coulometric Karl Fischer titration
+  type: title-part
+- language: en
+  script: Latn
+  content: Insulating liquids - Oil-impregnated paper and pressboard - Determination
+    of water by automatic coulometric Karl Fischer titration
+  type: main
+- language: fr
+  script: Latn
+  content: Isolants liquides
+  type: title-intro
+- language: fr
+  script: Latn
+  content: Cartons et papiers imprégnés d'huile
+  type: title-main
+- language: fr
+  script: Latn
+  content: Détermination de la teneur en eau par titrage coulométrique de Karl Fischer
+    automatique
+  type: title-part
+- language: fr
+  script: Latn
+  content: Isolants liquides - Cartons et papiers imprégnés d'huile - Détermination
+    de la teneur en eau par titrage coulométrique de Karl Fischer automatique
   type: main
 source:
 - type: src
-  content: https://webstore.iec.ch/publication/16697
+  content: https://webstore.iec.ch/publication/132478
 docidentifier:
 - content: IEC 60814 ED3
   type: IEC
   primary: true
-- content: iec:proj:16697
+- content: iec:proj:132478
   type: URN
+date:
+- type: created
+  at: '2025-03-14'
+- type: forecast
+  at: '2028-03-29'
 contributor:
 - role:
   - type: publisher
@@ -68,12 +90,13 @@ edition:
   content: '3'
 language:
 - en
+- fr
 script:
 - Latn
 status:
   stage:
-    abbreviation: DEL
-    content: '10.98'
+    abbreviation: ACD
+    content: '20.99'
   iteration: '1'
 relation:
 - type: related
@@ -83,6 +106,13 @@ relation:
     docidentifier:
     - content: iec:proj:5722
       type: URN
+- type: related
+  bibitem:
+    formattedref:
+      content: iec:proj:16697
+    docidentifier:
+    - content: iec:proj:16697
+      type: URN
 place:
 - city: Geneva
 ext:
@@ -91,5 +121,9 @@ ext:
     content: international-standard
   flavor: iec
   ics:
-  - code: '29.040'
-    text: Insulating fluids
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: 29.040.10
+    text: Insulating oils
+  - code: 29.035.10
+    text: Paper and board insulating materials
