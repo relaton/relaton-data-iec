@@ -17,11 +17,18 @@ on:
         options:
         - latest
         - all
+      dry_run:
+        description: Report what the crawl would do; write nothing (passes --dry-run)
+        required: false
+        default: false
+        type: boolean
 
 jobs:
   crawl:
     uses: relaton/support/.github/workflows/crawler.yml@main
     with:
-      args: "${{ github.event.inputs.args || 'latest' }}"
+      # `dry_run` passes `--dry-run` before the mode word (the adapter deals
+      # the positionals in order: MODE, then the two secrets from secrets.args).
+      args: "${{ inputs.dry_run && format('--dry-run {0}', github.event.inputs.args || 'latest') || github.event.inputs.args || 'latest' }}"
     secrets:
       args: "${{ secrets.IEC_HAPI_PROJ_PUBS_KEY }} ${{ secrets.IEC_HAPI_PROJ_PUBS_SECRET }}"
