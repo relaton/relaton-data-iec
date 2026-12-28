@@ -19,4 +19,4 @@ gem "pry-byebug"
 # (relaton/support crawler.yml) runs `bundle exec relaton-fetch <dataset>`
 # once this line is present instead of `bundle exec ruby crawler.rb`.
 # Revert this line to roll back.
-gem "relaton-fetch", git: "https://github.com/relaton/relaton-fetch.git", branch: "main"
+gem "relaton-fetch", "~> 0.1", ">= 0.1.1"
