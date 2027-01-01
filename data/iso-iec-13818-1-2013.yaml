@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 13818-1:2013
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:13818-1:2013:::'
+- content: 'urn:iec:std:iso-iec:13818-1:2013-05:::'
   type: URN
 date:
 - type: published
@@ -97,15 +97,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>ISO/IEC 13818-1:2013 specifies the system layer of the coding. It was developed principally to support the combination of the video and audio coding methods defined in ISO/IEC 13818-2 and ISO/IEC 13818-3. The system layer supports six basic functions:</p>
-
-          the synchronization of multiple compressed streams on decoding;
-          the interleaving of multiple compressed streams into a single stream;
-          the initialization of buffering for decoding start up;
-          continuous buffer management;
-          time identification;
-          multiplexing and signalling of various components in a system stream.
+    <ol>
+    <li>      the synchronization of multiple compressed streams on decoding;</li>
+    <li>      the interleaving of multiple compressed streams into a single stream;</li>
+    <li>      the initialization of buffering for decoding start up;</li>
+    <li>      continuous buffer management;</li>
+    <li>      time identification;</li>
+    <li>      multiplexing and signalling of various components in a system stream.</li>
+    </ol>
 status:
   stage:
     content: '95'
@@ -143,6 +144,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

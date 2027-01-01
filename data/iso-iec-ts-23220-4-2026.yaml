@@ -48,7 +48,7 @@ docidentifier:
 - content: ISO/IEC TS 23220-4:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:23220-4:2026:ts::'
+- content: 'urn:iec:std:iso-iec:23220-4:2026-04:ts::'
   type: URN
 date:
 - type: published
@@ -119,18 +119,18 @@ abstract:
     <p>More specifically, this document defines transport protocols for various RF solutions and for over the internet. It defines the application layers, such as the request-response protocols between an mdoc app and mdoc reader and between an mdoc reader and issuing authority.</p>
     <p>It further defines the security mechanism for issuer authentication, mdoc authentication and credential holder verification.</p>
     <p>This document also specifies mechanisms enabling parties other than the issuing authority to:</p>
-
-    use a machine to obtain the mdoc data;
-    bind the mdoc to the mdoc holder;
-    authenticate the origin of the mdoc data;
-    verify the integrity of the mdoc data.
-
+    <ul>
+    <li>use a machine to obtain the mdoc data;</li>
+    <li>bind the mdoc to the mdoc holder;</li>
+    <li>authenticate the origin of the mdoc data;</li>
+    <li>verify the integrity of the mdoc data.</li>
+    </ul>
     <p>The following items are out of scope for this document:</p>
-
-    provisioning of the mdoc data (this is covered by ISO/IEC TS 23220-3);
-    how holder’s consent to share data is obtained;
-    requirements on storage of mdoc data and mdoc private keys.
-
+    <ul>
+    <li>provisioning of the mdoc data (this is covered by ISO/IEC TS 23220-3);</li>
+    <li>how holder’s consent to share data is obtained;</li>
+    <li>requirements on storage of mdoc data and mdoc private keys.</li>
+    </ul>
     <p>Finally, it provides information to create a conformant profile.</p>
 status:
   stage:
@@ -169,6 +169,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TS
     content: technical-specification
   flavor: iec
   ics:

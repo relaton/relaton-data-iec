@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 21000-15:2006
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:21000-15:2006:::'
+- content: 'urn:iec:std:iso-iec:21000-15:2006-07:::'
   type: URN
 date:
 - type: published
@@ -99,7 +99,7 @@ abstract:
     <p>ISO/IEC 21000-15:2006 specifies the syntax and semantics of Event Report Requests (ER-R) and of Event Reports.</p>
     Syntax and semantics of Event Report Requests (ER-R)
     <p>Event Report Requests unambiguously specify the nature and conditions under which Event Reports must be sent to the specified recipients, as well as the recipients of the resulting Event Reports. The main parts of an ER-R are</p>
-    Event Report Request Descriptors that provides descriptive information about the Event Report Request itself;an Event Condition Descriptor that specifies a set of conditions that relate to either a Peer (e.g. it's internal time, status, technical capacity) or a Digital Item (if they have been acted upon by, for example, the use of Digital Item Processing) and that trigger the creation of Event Reports;an Event Report Specification that defines how the resulting Event Report should be structured and what information it should contain.
+    <ul><li>Event Report Request Descriptors that provides descriptive information about the Event Report Request itself;</li><li>an Event Condition Descriptor that specifies a set of conditions that relate to either a Peer (e.g. it's internal time, status, technical capacity) or a Digital Item (if they have been acted upon by, for example, the use of Digital Item Processing) and that trigger the creation of Event Reports;</li><li>an Event Report Specification that defines how the resulting Event Report should be structured and what information it should contain.</li></ul>
     Syntax and semantics of Event Reports
     <p>Upon the occurrence of the Event (as defined by the Event Report Request), a Peer will generate an Event Report, based on details contained within the Event Report Specification. The Event Report can then be sent to the recipient(s) as specified in the ER-R.</p>
     <p>ISO/IEC 21000-15:2006 further specifies mechanisms to automate the exchange of Event Reports. Event Reports may for instance, embed Event Report Requests that are to be processed upon reception of the Event Report by a Peer. This mechanism allows for Event Reports to be automatically forwarded to another Peer, or for sending back an Acknowledgment of Receipt to the Event Report's originating Peer.</p>
@@ -140,6 +140,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

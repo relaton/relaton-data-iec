@@ -50,7 +50,7 @@ docidentifier:
 - content: IEC 61439-2:2020
   type: IEC
   primary: true
-- content: 'urn:iec:std:iec:61439-2:2020:::'
+- content: 'urn:iec:std:iec:61439-2:2020-07:::'
   type: URN
 date:
 - type: published
@@ -125,36 +125,38 @@ abstract:
   content: "L’IEC 61439:2020 définit les exigences spécifiques applicables aux ensembles
     d’appareillage de puissance (dans l’ensemble du présent document, l’abréviation
     \"ensemble EAP\" est utilisée pour désigner un ensemble d’appareillage de puissance;
-    voir 3.1.101) comme suit:\n\n\tensembles dont la tension assignée ne dépasse pas
-    1 000 V en courant alternatif ou 1  500 V en courant continu;\n\tensembles conçus
-    pour une fréquence nominale de l’alimentation ou des alimentations entrantes ne
-    dépassant pas 1 000 Hz;\n\nNOTE 1 Les fréquences supérieures à 1 kHz sont considérées
-    comme des hautes fréquences, voir aussi l’IEC 60664-1:2007, 5.3.3.2.5 pour tenir
-    compte des contraintes supplémentaires relatives à la coordination de l’isolement.\n\n\n\tensembles
-    destinés à des applications d’intérieur et d’extérieur;\n\tensembles fixes ou
-    mobiles, avec ou sans enveloppe;\n\tensembles destinés à être utilisés avec des
-    équipements conçus pour la production, le transport, la distribution et la conversion
-    de l’énergie électrique, ainsi que pour la commande des matériels consommant de
-    l’énergie électrique et le traitement des données associées;\n\tensembles conçus
-    pour être utilisés dans des conditions spéciales d’emploi, par exemple à bord
-    de navires et de véhicules sur rails, à condition que les autres exigences spécifiques
-    correspondantes soient respectées.\n\nNOTE 2 Les exigences supplémentaires pour
-    les ensembles à bord des navires sont couvertes par l’IEC 60092-302-2.<br/>\nCette
-    troisième édition annule et remplace la deuxième édition parue en 2011 dont elle
-    constitue une révision technique.<br/>\nCette édition inclut les modifications
-    techniques majeures suivantes par rapport à l'édition précédente:\n\n\tajout des
-    Annexes DD, EE et FF pour les ensembles utilisables dans les installations photovoltaïques;\n\tclarification
+    voir 3.1.101) comme suit:\n<ul>\n\t<li>ensembles dont la tension assignée ne dépasse
+    pas 1 000 V en courant alternatif ou 1  500 V en courant continu;</li>\n\t<li>ensembles
+    conçus pour une fréquence nominale de l’alimentation ou des alimentations entrantes
+    ne dépassant pas 1 000 Hz;</li>\n</ul>\nNOTE 1 Les fréquences supérieures à 1
+    kHz sont considérées comme des hautes fréquences, voir aussi l’IEC 60664-1:2007,
+    5.3.3.2.5 pour tenir compte des contraintes supplémentaires relatives à la coordination
+    de l’isolement.\n\n<ul>\n\t<li>ensembles destinés à des applications d’intérieur
+    et d’extérieur;</li>\n\t<li>ensembles fixes ou mobiles, avec ou sans enveloppe;</li>\n\t<li>ensembles
+    destinés à être utilisés avec des équipements conçus pour la production, le transport,
+    la distribution et la conversion de l’énergie électrique, ainsi que pour la commande
+    des matériels consommant de l’énergie électrique et le traitement des données
+    associées;</li>\n\t<li>ensembles conçus pour être utilisés dans des conditions
+    spéciales d’emploi, par exemple à bord de navires et de véhicules sur rails, à
+    condition que les autres exigences spécifiques correspondantes soient respectées.</li>\n</ul>\nNOTE
+    2 Les exigences supplémentaires pour les ensembles à bord des navires sont couvertes
+    par l’IEC 60092-302-2.<br/>\nCette troisième édition annule et remplace la deuxième
+    édition parue en 2011 dont elle constitue une révision technique.<br/>\nCette
+    édition inclut les modifications techniques majeures suivantes par rapport à l'édition
+    précédente:\n<ol style=\"list-style-type:lower-alpha\">\n\t<li>ajout des Annexes
+    DD, EE et FF pour les ensembles utilisables dans les installations photovoltaïques;</li>\n\t<li>clarification
     des exigences concernant les formes de séparation interne et ajout de l’exigence
     selon laquelle, lorsque la forme de séparation de numéro supérieur à 1, toutes
     les parties à l’intérieur du compartiment de l’unité fonctionnelle qui restent
     actives lorsque l’unité fonctionnelle est désactivée doivent être protégées au
-    moins selon le degré de protection IPXXB;\n\talignement sur la structure de l’IEC
-    61439-1:2020;\n\tajout de la vérification de l’échauffement pour (i) la vérification
-    de l’échauffement des ensembles à ventilation naturelle et des circuits de courant
-    assigné supérieur à 1 600 A par une combinaison de comparaison entre une conception
-    de référence et le calcul, et (ii) la vérification de l’échauffement des ensembles
-    à ventilation forcée et avec des courants assignés jusqu’à 1 600 A;\n\tprise en
-    compte du degré de protection IP pour la ventilation forcée.\n"
+    moins selon le degré de protection IPXXB;</li>\n\t<li>alignement sur la structure
+    de l’IEC 61439-1:2020;</li>\n\t<li>ajout de la vérification de l’échauffement
+    pour (i) la vérification de l’échauffement des ensembles à ventilation naturelle
+    et des circuits de courant assigné supérieur à 1 600 A par une combinaison de
+    comparaison entre une conception de référence et le calcul, et (ii) la vérification
+    de l’échauffement des ensembles à ventilation forcée et avec des courants assignés
+    jusqu’à 1 600 A;</li>\n\t<li>prise en compte du degré de protection IP pour la
+    ventilation forcée.</li>\n</ol>"
 status:
   stage:
     content: '60'
@@ -180,6 +182,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

@@ -50,7 +50,7 @@ docidentifier:
 - content: ISO/IEC 24760-2:2015
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:24760-2:2015:::'
+- content: 'urn:iec:std:iso-iec:24760-2:2015-06:::'
   type: URN
 date:
 - type: published
@@ -119,10 +119,10 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC 24760-2:2015</p>
-
-    provides guidelines for the implementation of systems for the management of identity information, and
-    specifies requirements for the implementation and operation of a framework for identity management.
-
+    <ul>
+    <li>provides guidelines for the implementation of systems for the management of identity information, and</li>
+    <li>specifies requirements for the implementation and operation of a framework for identity management.</li>
+    </ul>
     <p>ISO/IEC 24760-2:2015 is applicable to any information system where information relating to identity is processed or stored.</p>
 - language: fr
   script: Latn
@@ -168,6 +168,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 24760-1:2011
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:24760-1:2011:::'
+- content: 'urn:iec:std:iso-iec:24760-1:2011-12:::'
   type: URN
 date:
 - type: published
@@ -99,10 +99,10 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC 24760-1:2011</p>
-
-    defines terms for identity management, and
-    specifies core concepts of identity and identity management and their relationships.
-
+    <ul>
+    <li>defines terms for identity management, and</li>
+    <li>specifies core concepts of identity and identity management and their relationships.</li>
+    </ul>
     <p>It is applicable to any information system that processes identity information.</p>
     <p>A bibliography of documents describing various aspects of identity information management is provided.</p>
 status:
@@ -142,6 +142,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

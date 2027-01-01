@@ -45,7 +45,7 @@ docidentifier:
 - content: ISO/IEC 9834-7:2005
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:9834-7:2005:::'
+- content: 'urn:iec:std:iso-iec:9834-7:2005-05:::'
   type: URN
 date:
 - type: published
@@ -116,12 +116,12 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC 9834-7:2005 specifies procedures for registration authorities responsible for the assignment to organizations of names that are globally unambiguous in the context of:</p>
-    O/R addresses, as defined in ISO/IEC 10021-2;Directory names, as defined in ISO/IEC 9594-2; andASN.1 object identifiers, as defined in ISO/IEC 8824-1.
+    <ul><li>O/R addresses, as defined in ISO/IEC 10021-2;</li><li>Directory names, as defined in ISO/IEC 9594-2; and</li><li>ASN.1 object identifiers, as defined in ISO/IEC 8824-1.</li></ul>
 - language: fr
   script: Latn
   content: |-
     <p>L'ISO/CEI 9834-7:2005 spécifie des procédures pour les organismes d'enregistrement chargés de l'attribution, aux organisations, de noms mondialement uniques dans le contexte</p>
-    des adresses expéditeur/destinataire, définies dans l'ISO/CEI 10021-2,des noms d'annuaire, définis dans l'ISO/CEI 9594-2, etdes identificateurs d'objet ASN.1, définis dans l'ISO/CEI 8824-1.
+    <ul><li>des adresses expéditeur/destinataire, définies dans l'ISO/CEI 10021-2,</li><li>des noms d'annuaire, définis dans l'ISO/CEI 9594-2, et</li><li>des identificateurs d'objet ASN.1, définis dans l'ISO/CEI 8824-1.</li></ul>
 status:
   stage:
     content: '95'
@@ -159,6 +159,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

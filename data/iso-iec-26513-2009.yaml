@@ -25,7 +25,7 @@ docidentifier:
 - content: ISO/IEC 26513:2009
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:26513:2009:::'
+- content: 'urn:iec:std:iso-iec:26513:2009-10:::'
   type: URN
 date:
 - type: published
@@ -101,19 +101,19 @@ abstract:
     <p>The order of clauses in ISO/IEC 26513:2009 does not imply that the software user documentation should be tested in this order. </p>
     <p>In each clause, the requirements are media-independent, as far as possible. The informative checklists found in Annexes A and B may be used at each phase of the documentation process to verify that the appropriate steps have been carried out, and that the finished product has acceptable quality.</p>
     <p>ISO/IEC 26513:2009 can be helpful for testing and reviewing the following types of documentation:</p>
-
-    documentation of products other than software, for example, hardware or devices;
-    multimedia systems using animation, video, and sound;
-    computer-based training (CBT) packages and specialized course materials intended primarily for use in formal training programs;
-    documentation produced for installers, computer operators, or system administrators who are not end users;
-    maintenance documentation describing the internal operation of systems software.
-
+    <ul>
+    <li>documentation of products other than software, for example, hardware or devices;</li>
+    <li>multimedia systems using animation, video, and sound;</li>
+    <li>computer-based training (CBT) packages and specialized course materials intended primarily for use in formal training programs;</li>
+    <li>documentation produced for installers, computer operators, or system administrators who are not end users;</li>
+    <li>maintenance documentation describing the internal operation of systems software.</li>
+    </ul>
     <p>ISO/IEC 26513:2009 is applicable to testers, reviewers, and other related roles, including a variety of specialists:</p>
-
-    usability testers, documentation reviewers, and subject-matter experts;
-    information designers and architects who plan the structure and format of products in a documentation set;
-    usability specialists and business analysts who identify the tasks the intended users will perform with the software.
-
+    <ul>
+    <li>usability testers, documentation reviewers, and subject-matter experts;</li>
+    <li>information designers and architects who plan the structure and format of products in a documentation set;</li>
+    <li>usability specialists and business analysts who identify the tasks the intended users will perform with the software.</li>
+    </ul>
     <p>It can also be consulted by those with other roles and interests in the documentation process. </p>
     <p>Managers of the software development process or the documentation process should consider the testing of documentation as part of their planning and management activities. Project managers, in particular, have an important role in planning the testing and reviewing of documentation.</p>
     <p>Testing of the documentation is likely to highlight any defects or nonconformances in tools that are used to create or display on-screen documentation. Similarly, usability testing of the documentation is likely to highlight defects or nonconformances with the presentation or layout of documentation and associated graphics and other media. As a result, there are a number of roles that should be involved in the testing of documentation because their work affects the content, display or presentation of documentation for the user, for example, developers of tools for creating on-screen documentation, graphic designers producing material displayed as part of the documentation, and human-factors experts who identify principles for making documentation more accessible and easily used, also user interface designers and ergonomics experts working together to design the presentation of the documentation on-screen. In some organizations these roles may have different titles, or an individual may perform more than one of these roles.</p>
@@ -157,6 +157,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

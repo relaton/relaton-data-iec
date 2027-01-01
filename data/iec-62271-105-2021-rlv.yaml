@@ -79,7 +79,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC 62271-105:2021 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC 62271-105:2021 applies to three-pole units for public and industrial distribution systems which are functional assemblies of switches composed of switches or switch-disconnectors and current-limiting fuses designed so as to be capable of<br/>
     - breaking, at the rated voltage, any current up to and including the rated short-circuit breaking current;<br/>
@@ -90,7 +90,8 @@ abstract:
     - rated TRV has been removed (TRV is only a test parameter), as in the latest revision of IEC 62271-100;<br/>
     - differentiation has been introduced between requirements expressed for fulfilling the function expected from a switch-fuse combination, from requirements only relevant when the function is performed by a stand-alone device. The goal is to avoid duplication or conflicts of requirements with a standard dealing with assemblies, when the function is implemented within such an assembly.</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '60'
@@ -116,6 +117,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:
@@ -129,4 +131,3 @@ ext:
     abbreviation: PUBLISHED
     content: PUBLISHED
   price_code: iec:RE
-...

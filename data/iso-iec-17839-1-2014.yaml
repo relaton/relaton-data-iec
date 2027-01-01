@@ -28,7 +28,7 @@ docidentifier:
 - content: ISO/IEC 17839-1:2014
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:17839-1:2014:::'
+- content: 'urn:iec:std:iso-iec:17839-1:2014-07:::'
   type: URN
 date:
 - type: published
@@ -97,24 +97,24 @@ abstract:
   content: |2-
 
     <p>ISO/IEC 17839-1:2014 establishes</p>
-
-    functional architecture of a Biometric System-on-Card
-    definition of type S1 (fully ISO/IEC 7810 compliant) and type S2 implementation of a Biometric System-on-Card
-    sensor types in a Biometric System-on-Card
-    minimum requirements to a Biometric System-on-Card with respect to
-
-    discriminative power (i.e. biometric accuracy criteria)
-    interfaces
-    power supply options
-
-
-
+    <ul>
+    <li>functional architecture of a Biometric System-on-Card</li>
+    <li>definition of type S1 (fully ISO/IEC 7810 compliant) and type S2 implementation of a Biometric System-on-Card</li>
+    <li>sensor types in a Biometric System-on-Card</li>
+    <li>minimum requirements to a Biometric System-on-Card with respect to
+    <ul>
+    <li>discriminative power (i.e. biometric accuracy criteria)</li>
+    <li>interfaces</li>
+    <li>power supply options</li>
+    </ul>
+    </li>
+    </ul>
     <p>The following aspects are out of scope of ISO/IEC 17839-1:2014:</p>
-
-    off-card biometric comparison, storage-on-card
-    work-load sharing implementations
-    detailed specification and configuration of individual components
-
+    <ul>
+    <li>off-card biometric comparison, storage-on-card</li>
+    <li>work-load sharing implementations</li>
+    <li>detailed specification and configuration of individual components</li>
+    </ul>
     <p>ISO/IEC 17839-1:2014 provides a functional architectural description of a Biometric System-on-Card and describes how the interfaces are mapped using existing commands and data structures from other International Standards.</p>
 status:
   stage:
@@ -153,6 +153,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

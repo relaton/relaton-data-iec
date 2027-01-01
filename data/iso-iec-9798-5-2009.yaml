@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 9798-5:2009
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:9798-5:2009:::'
+- content: 'urn:iec:std:iso-iec:9798-5:2009-12:::'
   type: URN
 date:
 - type: published
@@ -95,13 +95,13 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC 9798-5:2009 specifies entity authentication mechanisms using zero-knowledge techniques:</p>
-
-    mechanisms based on identities and providing unilateral authentication;
-    mechanisms based on integer factorization and providing unilateral authentication;
-    mechanisms based on discrete logarithms with respect to numbers that are either prime or composite, and providing unilateral authentication;
-    mechanisms based on asymmetric encryption systems and providing either unilateral authentication, or mutual authentication;
-    mechanisms based on discrete logarithms on elliptic curves and providing unilateral authentication.
-
+    <ul>
+    <li>mechanisms based on identities and providing unilateral authentication;</li>
+    <li>mechanisms based on integer factorization and providing unilateral authentication;</li>
+    <li>mechanisms based on discrete logarithms with respect to numbers that are either prime or composite, and providing unilateral authentication;</li>
+    <li>mechanisms based on asymmetric encryption systems and providing either unilateral authentication, or mutual authentication;</li>
+    <li>mechanisms based on discrete logarithms on elliptic curves and providing unilateral authentication.</li>
+    </ul>
     <p>These mechanisms are constructed using the principles of zero-knowledge techniques, but they are not necessarily zero-knowledge according to the strict definition for every choice of parameters.</p>
 status:
   stage:
@@ -140,6 +140,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

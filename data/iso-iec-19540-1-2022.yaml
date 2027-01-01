@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 19540-1:2022
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:19540-1:2022:::'
+- content: 'urn:iec:std:iso-iec:19540-1:2022-03:::'
   type: URN
 date:
 - type: published
@@ -93,16 +93,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>There are four parts to this specification, two are normative and two informative. The normative parts are:</p>
-
-    The UAF Domain Metamodel (DMM) (this document) that provides the definition of concepts, relationships and viewpoints for the framework. The UAF DMM is the basis for any implementation of UAF including non-UML/SysML implementations.
-    The UAF Profile (UAFP) (see document dtc/19-06-15) is a UML/SysML implementation of the UAF DMM
-
+    <ol>
+    <li>The UAF Domain Metamodel (DMM) (this document) that provides the definition of concepts, relationships and viewpoints for the framework. The UAF DMM is the basis for any implementation of UAF including non-UML/SysML implementations.</li>
+    <li>The UAF Profile (UAFP) (see document dtc/19-06-15) is a UML/SysML implementation of the UAF DMM</li>
+    </ol>
     <p>The informative parts are:</p>
-
-    The UAF Traceability, Annex A (see document dtc/19-06-17), which details the mappings between the UAF and the various frameworks and languages that contribute to the UAF.
-    The UAF Example Model, Annex B (see document dtc/19-06-18), which illustrates a practical usage of UAF.
+    <ol start="3">
+    <li>The UAF Traceability, Annex A (see document dtc/19-06-17), which details the mappings between the UAF and the various frameworks and languages that contribute to the UAF.</li>
+    <li>The UAF Example Model, Annex B (see document dtc/19-06-18), which illustrates a practical usage of UAF.</li>
+    </ol>
 status:
   stage:
     content: '60'
@@ -140,6 +141,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

@@ -28,7 +28,7 @@ docidentifier:
 - content: ISO/IEC 14496-1:2004
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:14496-1:2004:::'
+- content: 'urn:iec:std:iso-iec:14496-1:2004-11:::'
   type: URN
 date:
 - type: published
@@ -98,7 +98,7 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC 14496-1:2004 specifies system-level functionalities for the communication of interactive audio-visual scenes. It specifies the following tools: </p>
-    a terminal model for time and buffer management; a coded representation of metadata for the identification, description and logical dependencies of the elementary streams; a coded representation object content information, a descriptive audio-visual content information;an interface to intellectual property management and protection systems;a coded representation of synchronization information; anda multiplexed representation of individual elementary streams in a single stream.
+    <ul><li>a terminal model for time and buffer management; </li><li>a coded representation of metadata for the identification, description and logical dependencies of the elementary streams; </li><li>a coded representation object content information, a descriptive audio-visual content information;</li><li>an interface to intellectual property management and protection systems;</li><li>a coded representation of synchronization information; and</li><li>a multiplexed representation of individual elementary streams in a single stream.</li></ul>
 status:
   stage:
     content: '95'
@@ -136,6 +136,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

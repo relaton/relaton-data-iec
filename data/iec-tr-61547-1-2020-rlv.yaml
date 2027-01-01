@@ -82,7 +82,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC TR 61547-1:2020 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC TR 61547-1:2020 describes an objective light flickermeter, which can be applied for the following purposes:<br/>
     - measuring the intrinsic performance of all lighting equipment without the application of voltage fluctuations in terms of illuminance flicker; during this measurement, the lighting equipment is supplied with a stable mains;<br/>
@@ -91,7 +91,8 @@ abstract:
     - the scope of this document has been clarified to make a distinction between flicker testing without voltage fluctuations to measure the intrinsic performance of lighting equipment and flicker testing in which a specific set of voltage fluctuations are applied in order to measure the immunity of the lighting equipment to voltage fluctuations present on the mains;<br/>
     - the test procedure for flicker testing has been clarified.</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '60'
@@ -117,6 +118,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TR
     content: technical-report
   flavor: iec
   ics:
@@ -130,4 +132,3 @@ ext:
     abbreviation: PUBLISHED
     content: PUBLISHED
   price_code: iec:RD
-...

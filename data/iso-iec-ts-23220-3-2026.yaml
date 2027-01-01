@@ -48,7 +48,7 @@ docidentifier:
 - content: ISO/IEC TS 23220-3:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:23220-3:2026:ts::'
+- content: 'urn:iec:std:iso-iec:23220-3:2026-06:ts::'
   type: URN
 date:
 - type: published
@@ -115,12 +115,12 @@ abstract:
   script: Latn
   content: |-
     <p>This document provides building blocks for mobile eID-System infrastructures and normalizes protocols, interfaces and services for mdoc apps by:</p>
-
-    specifying interfaces for data interchange for installing of software in installation phase as well as issuing and deriving of attributes and credentials in issuing phase;
-    specifying security and data protection mechanisms;
-    applying privacy-enhancing mechanisms;
-    specifying discoverability mechanisms.
-
+    <ul>
+    <li>specifying interfaces for data interchange for installing of software in installation phase as well as issuing and deriving of attributes and credentials in issuing phase;</li>
+    <li>specifying security and data protection mechanisms;</li>
+    <li>applying privacy-enhancing mechanisms;</li>
+    <li>specifying discoverability mechanisms.</li>
+    </ul>
     <p>Mechanisms for updating or revoking of attributes and credentials or mdocs are out of scope of this document and are provided by SA specific protocols.</p>
     <p>This document is applicable to entities involved in specifying, architecting, designing, testing, maintaining, administering and operating a mobile eID-System in parts or entirely.</p>
 status:
@@ -160,6 +160,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TS
     content: technical-specification
   flavor: iec
   ics:

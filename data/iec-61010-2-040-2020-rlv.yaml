@@ -80,7 +80,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC 61010-2-040:2020 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC 61010-2-040:2020 specifies safety requirements for electrical equipment intended for sterilization, washing, and disinfection of medical materials in the medical, veterinary, pharmaceutical and laboratory fields, when used under the environmental conditions of 1.4. Examples of such equipment include the following:<br/>
     - sterilizers and disinfectors using steam and/or hot water as the sterilant;<br/>
@@ -92,7 +92,8 @@ abstract:
     - added tolerance for stability of a.c. voltage test equipment to 6.8.3.1;<br/>
     - the status of a Group Safety Publication has been removed (this does not change the technical requirements in the document).</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '60'
@@ -118,6 +119,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:
@@ -133,4 +135,3 @@ ext:
     abbreviation: PUBLISHED
     content: PUBLISHED
   price_code: iec:RC
-...

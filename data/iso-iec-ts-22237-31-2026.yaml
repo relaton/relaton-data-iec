@@ -47,7 +47,7 @@ docidentifier:
 - content: ISO/IEC TS 22237-31:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:22237-31:2026:ts::'
+- content: 'urn:iec:std:iso-iec:22237-31:2026-02:ts::'
   type: URN
 date:
 - type: published
@@ -112,16 +112,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>This document:</p>
-
-    <!-- [if !supportLists]-->defines metrics as key performance indicators (KPIs) for resilience, dependability, fault tolerance and availability tolerance for data centres;
-    <!-- [if !supportLists]-->covers the data centre infrastructure (DCI) of power distribution and supply, and environmental control;
-    <!-- [if !supportLists]-->can be referred to for covering further infrastructures, e.g. telecommunications cabling;
-    <!-- [if !supportLists]-->defines the measurement and calculation of the KPIs and resilience levels (RLs);
-    <!-- [if !supportLists]-->targets maintainability, recoverability and vulnerability;
-    <!-- [if !supportLists]-->provides examples for calculating these KPIs for the purpose of analytical comparison of different DCIs.
-    This document does not apply to IT equipment, cloud services, software or business applications.
+    <ol style="list-style-type: lower-alpha;">
+    <li><!-- [if !supportLists]-->defines metrics as key performance indicators (KPIs) for resilience, dependability, fault tolerance and availability tolerance for data centres;</li>
+    <li><!-- [if !supportLists]-->covers the data centre infrastructure (DCI) of power distribution and supply, and environmental control;</li>
+    <li><!-- [if !supportLists]-->can be referred to for covering further infrastructures, e.g. telecommunications cabling;</li>
+    <li><!-- [if !supportLists]-->defines the measurement and calculation of the KPIs and resilience levels (RLs);</li>
+    <li><!-- [if !supportLists]-->targets maintainability, recoverability and vulnerability;</li>
+    <li><!-- [if !supportLists]-->provides examples for calculating these KPIs for the purpose of analytical comparison of different DCIs.</li>
+    <li>This document does not apply to IT equipment, cloud services, software or business applications.</li>
+    </ol>
 status:
   stage:
     content: '60'
@@ -159,6 +160,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TS
     content: technical-specification
   flavor: iec
   ics:

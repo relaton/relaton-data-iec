@@ -30,7 +30,7 @@ docidentifier:
 - content: ISO/IEC 18013-3:2017
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:18013-3:2017:::'
+- content: 'urn:iec:std:iso-iec:18013-3:2017-04:::'
   type: URN
 date:
 - type: published
@@ -99,11 +99,11 @@ abstract:
     <p>ISO 18013-3:2017</p>
     <p>-      is based on the machine-readable data content specified in ISO/IEC 18013‑2;</p>
     <p>-      specifies mechanisms and rules available to issuing authorities (IAs) for:</p>
-
-    -      access control (i.e. limiting access to the machine-readable data recorded on the IDL),
-    -      document authentication (i.e. confirming that the document was issued by the claimed IA), and
-    -      data integrity validation (i.e. confirming that the data has not been changed since issuing).
-
+    <ul>
+    <li>-      access control (i.e. limiting access to the machine-readable data recorded on the IDL),</li>
+    <li>-      document authentication (i.e. confirming that the document was issued by the claimed IA), and</li>
+    <li>-      data integrity validation (i.e. confirming that the data has not been changed since issuing).</li>
+    </ul>
     <p>ISO 1813-3:2017 does not address issues related to the subsequent use of data obtained from the IDL, e.g. privacy issues.</p>
 status:
   stage:
@@ -142,6 +142,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

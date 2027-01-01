@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC/IEEE 8802-1AR:2014
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec-ieee:8802-1::::'
+- content: 'urn:iec:std:iso-iec-ieee:8802-1ar:2014-02:::'
   type: URN
 date:
 - type: published
@@ -111,12 +111,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>A secure device identifier (DevID) is a cryptographic identity bound to a device used for assertion of the device's identity. ISO/IEC/IEEE 8802-1AR:2014 specifies</p>
-
-    globally unique per-device identifiers and the management and cryptographic binding of a device to its identifiers,
-    the relationship between an initially installed identity and subsequent locally significant identities, and
-    interfaces and methods for use of DevIDs with existing and new provisioning and authentication protocols.
+    <ul>
+    <li>globally unique per-device identifiers and the management and cryptographic binding of a device to its identifiers,</li>
+    <li>the relationship between an initially installed identity and subsequent locally significant identities, and</li>
+    <li>interfaces and methods for use of DevIDs with existing and new provisioning and authentication protocols.</li>
+    </ul>
 status:
   stage:
     content: '95'
@@ -166,6 +167,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

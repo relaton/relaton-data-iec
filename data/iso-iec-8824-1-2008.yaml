@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 8824-1:2008
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:8824-1:2008:::'
+- content: 'urn:iec:std:iso-iec:8824-1:2008-12:::'
   type: URN
 date:
 - type: published
@@ -100,11 +100,11 @@ abstract:
   content: |-
     <p>ISO/IEC 8824-1:2008 specifies a standard notation called Abstract Syntax Notation One (ASN.1) that is used for the definition of data types, values, and constraints on data types.</p>
     <p>ISO/IEC 8824-1:2008</p>
-
-    defines a number of simple types, with their tags, and specifies a notation for referencing these types and for specifying values of these types;
-    defines mechanisms for constructing new types from more basic types, and specifies a notation for defining such types and assigning them tags, and for specifying values of these types;
-    defines character sets (by reference to other ITU-T Recommendations and International Standards) for use within ASN.1.
-
+    <ul>
+    <li>defines a number of simple types, with their tags, and specifies a notation for referencing these types and for specifying values of these types;</li>
+    <li>defines mechanisms for constructing new types from more basic types, and specifies a notation for defining such types and assigning them tags, and for specifying values of these types;</li>
+    <li>defines character sets (by reference to other ITU-T Recommendations and International Standards) for use within ASN.1.</li>
+    </ul>
     <p>ISO/IEC 8824-1:2008 can be applied whenever it is necessary to define the abstract syntax of information.</p>
     <p>ISO/IEC 8824-1:2008 is referenced by other standards which define encoding rules for the ASN.1 types.</p>
 status:
@@ -144,6 +144,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

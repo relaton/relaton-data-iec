@@ -83,7 +83,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC 61010-2-033:2019 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC 61010-2-033:2019 specifies safety requirements for hand-held multimeters for domestic and professional use, capable of measuring mains. Hand-held multimeters are multi-range multifunction measuring instruments intended to measure voltage and other electrical quantities such as resistance or current. Their primary purpose is to measure voltage on a live mains. They are suitable to be supported by one hand during normal use. This second edition cancels and replaces the first edition published in 2012. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:<br/>
     - The scope has been reduced to hand-held multimeters. Voltmeters and clamp multimeters have been removed. They are addressed respectively by IEC 61010-2-030 and IEC 61010-2-032. The relevant definitions have been removed.<br/>
@@ -97,7 +97,8 @@ abstract:
     - An informative Annex CC about dimensions of 4-mm banana terminals has been added.<br/>
     - A flowchart for insulation according to the type of circuit has been added in a new Annex DD.</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '95'
@@ -123,6 +124,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:
@@ -138,4 +140,3 @@ ext:
     abbreviation: REVISED
     content: REVISED
   price_code: iec:RD
-...

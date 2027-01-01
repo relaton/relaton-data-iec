@@ -28,7 +28,7 @@ docidentifier:
 - content: ISO/IEC 29101:2013
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:29101:2013:::'
+- content: 'urn:iec:std:iso-iec:29101:2013-10:::'
   type: URN
 date:
 - type: published
@@ -98,11 +98,11 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC 29101:2013 defines a privacy architecture framework that</p>
-
-    specifies concerns for information and communication technology (ICT) systems that process personally identifiable information (PII);
-    lists components for the implementation of such systems; and
-    provides architectural views contextualizing these components.
-
+    <ul>
+    <li>specifies concerns for information and communication technology (ICT) systems that process personally identifiable information (PII);</li>
+    <li>lists components for the implementation of such systems; and</li>
+    <li>provides architectural views contextualizing these components.</li>
+    </ul>
     <p>ISO/IEC 29101:2013 is applicable to entities involved in specifying, procuring, architecting, designing, testing, maintaining, administering and operating ICT systems that process PII. It focuses primarily on ICT systems that are designed to interact with PII principals.</p>
 status:
   stage:
@@ -141,6 +141,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

@@ -82,7 +82,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC 61010-2-032:2019 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC 61010-2-032:2019 specifies safety requirements for hand-held and hand-manipulated current sensors described below. These current sensors are for measuring, detecting or injecting current, or indicating current waveforms on circuits without physically opening the current path of the circuit being measured. They can be stand-alone current sensors or accessories to other equipment or parts of combined equipment (see Figure 101). These include measurement circuits which are part of electrical test and measurement equipment, laboratory equipment, or process control equipment. These current sensors and circuits need additional protective means between the current sensor, the circuit and an operator. This fourth edition cancels and replaces the third edition published in 2012. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous edition:<br/>
     - It has been indicated that current sensors used as fixed equipment are not within the scope of this document.<br/>
@@ -102,7 +102,8 @@ abstract:
     - A flowchart for insulation according to the type of circuit has been added in a new Annex DD.<br/>
     The contents of the corrigendum of February 2020 have been included in this copy.</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '95'
@@ -128,6 +129,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:
@@ -141,4 +143,3 @@ ext:
     abbreviation: REVISED
     content: REVISED
   price_code: iec:RF
-...

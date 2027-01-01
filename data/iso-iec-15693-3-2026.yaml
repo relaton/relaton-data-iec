@@ -46,7 +46,7 @@ docidentifier:
 - content: ISO/IEC 15693-3:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:15693-3:2026:::'
+- content: 'urn:iec:std:iso-iec:15693-3:2026-05:::'
   type: URN
 date:
 - type: published
@@ -113,12 +113,12 @@ abstract:
   script: Latn
   content: |-
     <p class="MsoBodyText">This document specifies:</p>
-
-    protocols and commands;
-    other parameters required to initialize communications between a vicinity integrated circuit card and a vicinity coupling device;
-    methods to detect and communicate with one card among several cards ("anticollision");
-    optional means to ease and speed up the selection of one among several cards based on application criteria.
-
+    <ul style="list-style-type: disc;">
+    <li class="ListContinue1">protocols and commands;</li>
+    <li class="ListContinue1">other parameters required to initialize communications between a vicinity integrated circuit card and a vicinity coupling device;</li>
+    <li class="ListContinue1">methods to detect and communicate with one card among several cards ("anticollision");</li>
+    <li class="ListContinue1">optional means to ease and speed up the selection of one among several cards based on application criteria.</li>
+    </ul>
     <p class="MsoBodyText">This document does not preclude the addition of other existing card standards on the vicinity integrated circuit card (VICC), such as ISO/IEC 7816-6 or others listed in this document.</p>
 status:
   stage:
@@ -157,6 +157,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

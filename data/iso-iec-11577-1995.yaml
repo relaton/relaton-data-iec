@@ -41,7 +41,7 @@ docidentifier:
 - content: ISO/IEC 11577:1995
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:11577:1995:::'
+- content: 'urn:iec:std:iso-iec:11577:1995-05:::'
   type: URN
 date:
 - type: published
@@ -118,20 +118,22 @@ abstract:
     par la Rec. X.213 du CCITT | ISO 8348 ainsi que par ISO 8348 AD2 et ISO 8648.
     Le protocole défini dans la présente Recommandation de l'UIT-T | Norme internationale
     est appelé protocole de sécurité de couche réseau (NLSP). La présente Recommandation
-    de l'UIT-T | Norme internationale spécifie: \n1) La mise en oeuvre des services
-    de sécurité suivants définis dans la Rec. X.800 du CCITT | ISO 7498-2: \na) authentification
-    de l'entité homologue; \nb) authentification de l'origine des données; \nc) contrôle
-    d'accès; \nd) confidentialité des données en mode connexion; \ne) confidentialité
-    des données en mode sans connexion; \nf) confidentialité du flux de trafic; \ng)
+    de l'UIT-T | Norme internationale spécifie: <ul>\n<li>1) La mise en oeuvre des
+    services de sécurité suivants définis dans la Rec. X.800 du CCITT | ISO 7498-2:
+    <ul>\n<li>a) authentification de l'entité homologue; </li>\n<li>b) authentification
+    de l'origine des données; </li>\n<li>c) contrôle d'accès; </li>\n<li>d) confidentialité
+    des données en mode connexion; </li>\n<li>e) confidentialité des données en mode
+    sans connexion; </li>\n<li>f) confidentialité du flux de trafic; </li>\n<li>g)
     intégrité en mode connexion sans reprise (y compris intégrité des unités de données,
     dans laquelle l'intégrité de chaque SDU est protégée au cours d'une connexion);
-    \nh) intégrité en mode sans connexion.\n\n\n2) Les caractéristiques fonctionnelles
-    requises pour les applications déclarées conformes à la présente Recommandation
-    de l'UIT-T | Norme internationale. Les procédures du présent protocole sont définies
-    en termes de: \n      a) conditions requises pour les techniques cryptographiques
-    qui peuvent être\n        utilisées dans une instance de ce protocole; \nb) conditions
-    requises pour les informations acheminées dans l'association de sécurité utilisée
-    dans une instance de communication.\n\n\n\n<p>Bien que le degré de protection
+    </li>\n<li>h) intégrité en mode sans connexion.</li>\n</ul>\n</li>\n<li>2) Les
+    caractéristiques fonctionnelles requises pour les applications déclarées conformes
+    à la présente Recommandation de l'UIT-T | Norme internationale. Les procédures
+    du présent protocole sont définies en termes de: <ul>\n      <li>a) conditions
+    requises pour les techniques cryptographiques qui peuvent être\n        utilisées
+    dans une instance de ce protocole; </li>\n<li>b) conditions requises pour les
+    informations acheminées dans l'association de sécurité utilisée dans une instance
+    de communication.</li>\n</ul>\n</li>\n</ul>\n<p>Bien que le degré de protection
     offert par certains mécanismes\n  de sécurité dépende de l'utilisation de certaines
     techniques\n  cryptographiques, la mise en oeuvre correcte du présent protocole
     ne\n  dépend pas du choix d'un algorithme de codage ou de décodage particulier.\n
@@ -183,6 +185,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

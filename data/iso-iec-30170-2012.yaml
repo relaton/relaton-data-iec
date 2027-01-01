@@ -28,7 +28,7 @@ docidentifier:
 - content: ISO/IEC 30170:2012
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:30170:2012:::'
+- content: 'urn:iec:std:iso-iec:30170:2012-04:::'
   type: URN
 date:
 - type: published
@@ -92,14 +92,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>ISO/IEC 30170:2012 specifies the syntax and semantics of the computer programming language Ruby, and the requirements for conforming Ruby processors, strictly conforming Ruby programs, and conforming Ruby programs.</p>
     <p>It does not specify</p>
-
-    the limit of size or complexity of a program text which a conforming processor evaluates,
-    the minimal requirements of a data processing system that is capable of supporting a conforming processor,
-    the method for activating the execution of programs on a data processing system, and
-    the method for reporting syntactic and runtime errors.
+    <ul>
+    <li>the limit of size or complexity of a program text which a conforming processor evaluates,</li>
+    <li>the minimal requirements of a data processing system that is capable of supporting a conforming processor,</li>
+    <li>the method for activating the execution of programs on a data processing system, and</li>
+    <li>the method for reporting syntactic and runtime errors.</li>
+    </ul>
 status:
   stage:
     content: '60'
@@ -137,6 +138,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

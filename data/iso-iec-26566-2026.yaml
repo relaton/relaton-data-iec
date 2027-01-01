@@ -37,7 +37,7 @@ docidentifier:
 - content: ISO/IEC 26566:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:26566:2026:::'
+- content: 'urn:iec:std:iso-iec:26566:2026-05:::'
   type: URN
 date:
 - type: published
@@ -104,11 +104,11 @@ abstract:
   script: Latn
   content: |-
     <p>This document, within the context of methods’ and tools’ capability for supporting product line texture, defines:</p>
-
-    processes for product line texture management, operationalization, and support; those processes are described in terms of purpose, inputs, tasks, and outcomes;
-    method capabilities to support the defined tasks of each process;
-    tool capabilities that automate or semi-automate tasks and methods.
-
+    <ul>
+    <li>processes for product line texture management, operationalization, and support; those processes are described in terms of purpose, inputs, tasks, and outcomes;</li>
+    <li>method capabilities to support the defined tasks of each process;</li>
+    <li>tool capabilities that automate or semi-automate tasks and methods.</li>
+    </ul>
     <p>This document does not concern the processes and capabilities of tools and methods for a single system but rather deals with those for a family of products.</p>
 status:
   stage:
@@ -147,6 +147,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

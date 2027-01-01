@@ -28,7 +28,7 @@ docidentifier:
 - content: ISO/IEC 10373-8:2011
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:10373-8:2011:::'
+- content: 'urn:iec:std:iso-iec:10373-8:2011-03:::'
   type: URN
 date:
 - type: published
@@ -92,14 +92,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>ISO/IEC 10373-8:2011 describes a Test Methodology and a list of Test Scenarios to evaluate the compliance of a card with ISO/IEC 7816-12.</p>
     <p>Specifically, ISO/IEC 10373-8:2011:</p>
-
-    addresses USB 2.0 physical layer measurements and electrical compliance testing;
-    discusses issues relative to the Test Tools to analyse USB bus traffic and provides guidance for the Test Scenarios given in ISO/IEC 10373-8:2011;
-    proposes a classification of Test Scenarios given in ISO/IEC 10373-8:2011, along with validation criteria;
-    discusses Test Cases for compliance with the USB CCID Class Device.
+    <ul>
+    <li>addresses USB 2.0 physical layer measurements and electrical compliance testing;</li>
+    <li>discusses issues relative to the Test Tools to analyse USB bus traffic and provides guidance for the Test Scenarios given in ISO/IEC 10373-8:2011;</li>
+    <li>proposes a classification of Test Scenarios given in ISO/IEC 10373-8:2011, along with validation criteria;</li>
+    <li>discusses Test Cases for compliance with the USB CCID Class Device.</li>
+    </ul>
 status:
   stage:
     content: '60'
@@ -137,6 +138,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

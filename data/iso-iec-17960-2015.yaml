@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 17960:2015
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:17960:2015:::'
+- content: 'urn:iec:std:iso-iec:17960:2015-09:::'
   type: URN
 date:
 - type: published
@@ -101,13 +101,13 @@ abstract:
     <p>-      Digital signing of object or binary code;</p>
     <p>-      System configuration and resource availability;</p>
     <p>-      Metadata</p>
-
-    -      This is partially addressed by ISO/IEC 19770‑2;
-
+    <ul>
+    <li>-      This is partially addressed by ISO/IEC 19770‑2;</li>
+    </ul>
     <p>-      Transmission and representation issues</p>
-
-    -      Though this could be an issue in implementation, there are techniques such as Portable Document Format (PDF)[1] that can be used to mitigate these issues. This applies in particular to the transmission of digital signatures.
-
+    <ul>
+    <li>-      Though this could be an issue in implementation, there are techniques such as Portable Document Format (PDF)[1] that can be used to mitigate these issues. This applies in particular to the transmission of digital signatures.</li>
+    </ul>
 
     <p>[1] ISO 32000-1:2008 Document management ? Portable document format ? Part 1: PDF 1 specifies a digital form for representing electronic documents to enable users to exchange and view electronic documents independent of the environment in which they were created or the environment in which they are viewed or printed.</p>
 status:
@@ -147,6 +147,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

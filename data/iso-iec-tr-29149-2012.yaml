@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC TR 29149:2012
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:29149:2012:tr::'
+- content: 'urn:iec:std:iso-iec:29149:2012-03:tr::'
   type: URN
 date:
 - type: published
@@ -93,14 +93,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>ISO/IEC TR 29149:2012 explains how to provide and use time-stamping services so that time-stamp tokens are effective when used to provide timeliness, data integrity, and non-repudiation services in conjunction with other mechanisms. It defines:</p>
-
-    how time-stamp requesters should use time-stamp token generation services;
-    how TSAs (time-stamping authorities) should provide a service of guaranteed quality;
-    how TSAs should deserve trust based on good practices;
-    which algorithms and parameters should be used in TST (time-stamp token) generation and TST renewal, so that TSTs resist during the time period during which the TSTs can be verified as being valid;
-    how time-stamp verifiers should use the time-stamp token verification services, both when validating individual TSTs, and when validating sequences of renewal TSTs.
+    <ul>
+    <li>how time-stamp requesters should use time-stamp token generation services;</li>
+    <li>how TSAs (time-stamping authorities) should provide a service of guaranteed quality;</li>
+    <li>how TSAs should deserve trust based on good practices;</li>
+    <li>which algorithms and parameters should be used in TST (time-stamp token) generation and TST renewal, so that TSTs resist during the time period during which the TSTs can be verified as being valid;</li>
+    <li>how time-stamp verifiers should use the time-stamp token verification services, both when validating individual TSTs, and when validating sequences of renewal TSTs.</li>
+    </ul>
 status:
   stage:
     content: '60'
@@ -138,6 +139,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TR
     content: technical-report
   flavor: iec
   ics:

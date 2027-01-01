@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 14496-25:2009
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:14496-25:2009:::'
+- content: 'urn:iec:std:iso-iec:14496-25:2009-03:::'
   type: URN
 date:
 - type: published
@@ -97,13 +97,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>ISO/IEC 14496-25:2009 describes a model for connecting 3D Graphics
-    Compression tools defined in ISO/IEC 14496 to graphics primitives defined in any
-    other standard, specification or recommendation.</p>\n<p>The goal of ISO/IEC 14496-25:2009
-    is to specify an architectural model able to accommodate</p>\n\nthird-party XML
-    based description of scene graph and graphics primitives with\n(potential) binarization
-    tools and with\nMPEG-4 3D Graphics Compression tools specified in ISO/IEC 14496-2,
-    ISO/IEC 14496-11 and ISO/IEC 14496-16. \n"
+  content: |-
+    <p>ISO/IEC 14496-25:2009 describes a model for connecting 3D Graphics Compression tools defined in ISO/IEC 14496 to graphics primitives defined in any other standard, specification or recommendation.</p>
+    <p>The goal of ISO/IEC 14496-25:2009 is to specify an architectural model able to accommodate</p>
+    <ul>
+    <li>third-party XML based description of scene graph and graphics primitives with</li>
+    <li>(potential) binarization tools and with</li>
+    <li>MPEG-4 3D Graphics Compression tools specified in ISO/IEC 14496-2, ISO/IEC 14496-11 and ISO/IEC 14496-16. </li>
+    </ul>
 status:
   stage:
     content: '95'
@@ -141,6 +142,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

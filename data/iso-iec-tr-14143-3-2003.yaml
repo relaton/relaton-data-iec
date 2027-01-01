@@ -47,7 +47,7 @@ docidentifier:
 - content: ISO/IEC TR 14143-3:2003
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:14143-3:2003:tr::'
+- content: 'urn:iec:std:iso-iec:14143-3:2003-04:tr::'
   type: URN
 date:
 - type: published
@@ -114,7 +114,7 @@ abstract:
   script: Latn
   content: |-
     <p>ISO/IEC TR 14143-3:2003 establishes a framework for verifying the statements of an FSM Method and/or for conducting tests requested by the verification sponsor, relative to the following performance properties:</p>
-    repeatability and reproducibility;accuracy;convertibility;discrimination threshold;applicability to Functional Domains.
+    <ul><li>repeatability and reproducibility;</li><li>accuracy;</li><li>convertibility;</li><li>discrimination threshold;</li><li>applicability to Functional Domains.</li></ul>
     <p>NOTE Statements and test requests relative to other performance properties are outside the scope of ISO/IEC TR 14143-3:2003.</p>
     <p>ISO/IEC TR 14143-3:2003 aims to ensure that the output from the verification is objective, impartial, consistent and repeatable.</p>
     <p>The verification report, produced as a result of applying ISO/IEC TR 14143-3:2003, will enable the prospective user to select the FSM Method which best meets their needs.</p>
@@ -155,6 +155,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TR
     content: technical-report
   flavor: iec
   ics:

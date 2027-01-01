@@ -43,7 +43,7 @@ docidentifier:
 - content: IEC 61322:2020
   type: IEC
   primary: true
-- content: 'urn:iec:std:iec:61322:2020:::'
+- content: 'urn:iec:std:iec:61322:2020-01:::'
   type: URN
 date:
 - type: published
@@ -105,21 +105,21 @@ abstract:
     the radiation field may change with time, for example, nuclear power plants, particle
     accelerators, high-activity laboratories, fuel reprocessing plants, etc., and
     provide alarms when the radiation field goes outside predetermined limits.<br/>\nThe
-    assemblies considered in this document comprise at least:\n\n\ta detector assembly,
-    which may, for example, consist of a detector probe (for thermal neutrons such
-    as BF3 proportional counter, 3He proportional counter, 6LiI(Tl) scintillation
-    detector, etc.) and a moderating and absorbing medium surrounding the detector;\n\ta
+    assemblies considered in this document comprise at least:\n<ul>\n\t<li>a detector
+    assembly, which may, for example, consist of a detector probe (for thermal neutrons
+    such as BF3 proportional counter, 3He proportional counter, 6LiI(Tl) scintillation
+    detector, etc.) and a moderating and absorbing medium surrounding the detector;</li>\n\t<li>a
     processing assembly, which may be fitted into a centralized panel, which, in the
     case of warning assemblies and monitors, provides signal outputs and contacts
-    capable of activating alarm or other trip circuits;\n\talternatively, the case
-    when all the processing electronics are placed within the detection unit (so called
-    \"smart blocks\") may be considered. In this case the functions of the processing
-    assembly will be composed of only the indication, the providing signal outputs
-    and contacts.\n\n\n<p>This second edition cancels and replaces the first edition
-    published in 1994This edition includes the following significant technical changes
-    with respect to the previous edition:</p>\n\n\n\tthis document has been updated
-    to take account of the requirements of the relevant IEC standards, IEC 60532:2010
-    and IEC 61005:2014.\n"
+    capable of activating alarm or other trip circuits;</li>\n\t<li>alternatively,
+    the case when all the processing electronics are placed within the detection unit
+    (so called \"smart blocks\") may be considered. In this case the functions of
+    the processing assembly will be composed of only the indication, the providing
+    signal outputs and contacts.</li>\n</ul>\n\n<p>This second edition cancels and
+    replaces the first edition published in 1994This edition includes the following
+    significant technical changes with respect to the previous edition:</p>\n\n<ul>\n\t<li>this
+    document has been updated to take account of the requirements of the relevant
+    IEC standards, IEC 60532:2010 and IEC 61005:2014.</li>\n</ul>"
 - language: fr
   script: Latn
   content: "l'IEC 61322:2020 s'applique aux débitmètres d'équivalent de dose, aux
@@ -134,21 +134,21 @@ abstract:
     les laboratoires à haute activité de rayonnement, les usines de retraitement de
     combustible, etc.) et pour déclencher des alarmes lorsque le champ de rayonnement
     sort des limites prédéterminées.\n<p>Les ensembles couverts par le présent document
-    comprennent au moins:</p>\n\n\n\tun ensemble de détection, qui peut comprendre
+    comprennent au moins:</p>\n\n<ul>\n\t<li>un ensemble de détection, qui peut comprendre
     par exemple un détecteur de neutrons thermiques (par exemple, un compteur proportionnel
     BF3, un compteur proportionnel 3He, un détecteur à scintillation 6LiI(Tl), etc.)
-    et un matériau modérateur et absorbant enveloppant le détecteur;\n\tun ensemble
-    de traitement, pouvant être placé dans un bâtiment central, qui, dans le cas des
-    ensembles d'alarmes et des moniteurs, fournit des signaux de sortie et des contacts
-    capables d'activer une alarme ou d'autres circuits de déclenchement;\n\tsinon,
+    et un matériau modérateur et absorbant enveloppant le détecteur;</li>\n\t<li>un
+    ensemble de traitement, pouvant être placé dans un bâtiment central, qui, dans
+    le cas des ensembles d'alarmes et des moniteurs, fournit des signaux de sortie
+    et des contacts capables d'activer une alarme ou d'autres circuits de déclenchement;</li>\n\t<li>sinon,
     le cas où tous les composants électroniques de traitement sont placés à l'intérieur
     de l'unité de détection (\"blocs intelligents\") peut être envisagé. Dans ce cas,
     les fonctions de l'ensemble de traitement ne comprennent que l'indication, les
-    signaux de sortie et les contacts.\n\n\n<p>Cette deuxième édition annule et remplace
-    la première édition parue en 1994. Cette édition inclut les modifications techniques
-    majeures suivantes par rapport à l'édition précédente:</p>\n\n\n\tle présent document
-    a été mis à jour afin d'intégrer les exigences des normes IEC pertinentes: l'IEC
-    60532:2010 et l'IEC 61005:2014.\n"
+    signaux de sortie et les contacts.</li>\n</ul>\n\n<p>Cette deuxième édition annule
+    et remplace la première édition parue en 1994. Cette édition inclut les modifications
+    techniques majeures suivantes par rapport à l'édition précédente:</p>\n\n<ul>\n\t<li>le
+    présent document a été mis à jour afin d'intégrer les exigences des normes IEC
+    pertinentes: l'IEC 60532:2010 et l'IEC 61005:2014.</li>\n</ul>"
 status:
   stage:
     content: '60'
@@ -174,6 +174,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

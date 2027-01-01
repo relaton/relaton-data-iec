@@ -48,7 +48,7 @@ docidentifier:
 - content: ISO/IEC 29167-10:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:29167-10:2026:::'
+- content: 'urn:iec:std:iso-iec:29167-10:2026-03:::'
   type: URN
 date:
 - type: published
@@ -117,13 +117,13 @@ abstract:
     <p>This document specifies the crypto suite for AES-128 for the ISO/IEC 18000 air interface standards for radio frequency identification (RFID) devices. </p>
     <p>This document specifies the security services of an AES-128 crypto suite. AES has a fixed block size of 128 bits and a key size of 128 bits, 192 bits or 256 bits. This document uses AES with a fixed key size of 128 bits and is referred to as AES-128.</p>
     <p>This document specifies procedures for the authentication of a Tag and or an Interrogator using AES-128 and provides the following features:</p>
-
-    Tag authentication;
-    Tag authentication allowing authenticated and encrypted reading of part of the Tag’s memory;
-    Interrogator authentication;
-    Interrogator authentication allowing authenticated and encrypted writing of part of the Tag’s memory;
-    Mutual authentication.
-
+    <ul>
+    <li>Tag authentication;</li>
+    <li>Tag authentication allowing authenticated and encrypted reading of part of the Tag’s memory;</li>
+    <li>Interrogator authentication;</li>
+    <li>Interrogator authentication allowing authenticated and encrypted writing of part of the Tag’s memory;</li>
+    <li>Mutual authentication.</li>
+    </ul>
     <p>In this document, a Tag and an Interrogator can support one, a subset, or all of the specified options, clearly stating what is supported.</p>
 status:
   stage:
@@ -162,6 +162,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

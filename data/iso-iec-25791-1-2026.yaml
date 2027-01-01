@@ -112,12 +112,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>This document specifies the method for an application to:</p>
-
-    obtain OAuth tokens in a moderately secure manner for access to protected data;
-    use OpenID Connect (OIDC) to identify the customer (user); and
-    use tokens to access REST APIs in a moderately secure manner.
+    <ul>
+    <li>obtain OAuth tokens in a moderately secure manner for access to protected data;</li>
+    <li>use OpenID Connect (OIDC) to identify the customer (user); and</li>
+    <li>use tokens to access REST APIs in a moderately secure manner.</li>
+    </ul>
 status:
   stage:
     content: '60'
@@ -155,6 +156,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

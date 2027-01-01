@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 23002-5:2013
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:23002-5:2013:::'
+- content: 'urn:iec:std:iso-iec:23002-5:2013-07:::'
   type: URN
 date:
 - type: published
@@ -97,17 +97,18 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>ISO/IEC 23002-5:2013 describes:</p>
-
-           what is meant by conformance of what is specified in ISO/IEC 23002-4,
-           the structure of the reference software related to what is specified in ISO/IEC 23002-4.
-
+    <ul>
+    <li>       what is meant by conformance of what is specified in ISO/IEC 23002-4,</li>
+    <li>       the structure of the reference software related to what is specified in ISO/IEC 23002-4.</li>
+    </ul>
     <p>Currently the following standards/profiles are included in ISO/IEC 23002-4 and in ISO/IEC 23002-5:2013 as reference software:</p>
-
-           ISO/IEC 14496-2 Simple Profile,
-           ISO/IEC 14496-10 Constrained Baseline Profile,
-           ISO/IEC 14496-10 Progressive High Profile.
+    <ul>
+    <li>       ISO/IEC 14496-2 Simple Profile,</li>
+    <li>       ISO/IEC 14496-10 Constrained Baseline Profile,</li>
+    <li>       ISO/IEC 14496-10 Progressive High Profile.</li>
+    </ul>
 status:
   stage:
     content: '95'
@@ -145,6 +146,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

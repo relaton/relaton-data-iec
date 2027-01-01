@@ -113,12 +113,12 @@ abstract:
   script: Latn
   content: |-
     <p>This document specifies the syntax and semantics of description schemes for representing data exchanged by media things (e.g. media sensors, media actuators, and media storages). Moreover, it specifies the APIs to exchange these data between media things. The following interfaces are under the scope of this document:</p>
-
-    APIs for accessing media sensors, actuators, storage, managers, controllers, and aggregators;
-    structured data formats (XML) representing media thing’s base data types, including sensors, actuators, storage, managers, aggregators, controllers, and their elements;
-    structured data formats (XML) representing the media sensor’s output data; and,
-    structured data formats (XML) representing media actuator’s commands.
-
+    <ul>
+    <li>APIs for accessing media sensors, actuators, storage, managers, controllers, and aggregators;</li>
+    <li>structured data formats (XML) representing media thing’s base data types, including sensors, actuators, storage, managers, aggregators, controllers, and their elements;</li>
+    <li>structured data formats (XML) representing the media sensor’s output data; and,</li>
+    <li>structured data formats (XML) representing media actuator’s commands.</li>
+    </ul>
     <p>This document does not specify how sensing and actuating are carried out but defines the interfaces between the media things.</p>
 status:
   stage:
@@ -157,6 +157,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

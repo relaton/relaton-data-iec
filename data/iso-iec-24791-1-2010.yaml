@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC 24791-1:2010
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:24791-1:2010:::'
+- content: 'urn:iec:std:iso-iec:24791-1:2010-08:::'
   type: URN
 date:
 - type: published
@@ -93,14 +93,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>ISO/IEC 24791 defines a Software System Infrastructure that enables radio frequency identification (RFID) system operations between business applications and RFID interrogators. RFID software systems are composed of RFID interrogators, intermediate software systems, and applications that provide control and coordination of air interface operation, tag and sensor information exchange, and health and performance management of system components. </p>
     <p>ISO/IEC 24791-1:2010 provides the following:</p>
-
-    an overview of the Software System Infrastructure;
-    the relationship of the Software System Infrastructure to existing ISO components, e.g. ISO/IEC 15962;
-    a basic description of each Software System Infrastructure component and the services that it provides (The detailed description of a particular component can be found in other parts of ISO/IEC 24791.);
-    illustrative (informative) deployment models of the components of the Software System Infrastructure.
+    <ul>
+    <li>an overview of the Software System Infrastructure;</li>
+    <li>the relationship of the Software System Infrastructure to existing ISO components, e.g. ISO/IEC 15962;</li>
+    <li>a basic description of each Software System Infrastructure component and the services that it provides (The detailed description of a particular component can be found in other parts of ISO/IEC 24791.);</li>
+    <li>illustrative (informative) deployment models of the components of the Software System Infrastructure.</li>
+    </ul>
 status:
   stage:
     content: '60'
@@ -138,6 +139,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

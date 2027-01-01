@@ -29,7 +29,7 @@ docidentifier:
 - content: ISO/IEC TS 13249-7:2013
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso-iec:13249-7:2013:ts::'
+- content: 'urn:iec:std:iso-iec:13249-7:2013-02:ts::'
   type: URN
 date:
 - type: published
@@ -97,12 +97,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |
+  content: |-
     <p>The ISO/IEC 13249 series defines a number of packages of generic data types common to various kinds of data used in multimedia and application areas, to enable that data to be stored and manipulated in an SQL database.</p>
     <p>ISO/IEC TS 13249-7:2013:</p>
-
-    defines concepts specific to ISO/IEC TS 13249-7:2013;
-    defines history user-defined types and their associated routines.
+    <ul>
+    <li>defines concepts specific to ISO/IEC TS 13249-7:2013;</li>
+    <li>defines history user-defined types and their associated routines.</li>
+    </ul>
 status:
   stage:
     content: '95'
@@ -140,6 +141,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: TS
     content: technical-specification
   flavor: iec
   ics:

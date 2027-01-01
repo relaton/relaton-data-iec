@@ -37,7 +37,7 @@ docidentifier:
 - content: ISO 22742:2026
   type: IEC
   primary: true
-- content: 'urn:iec:std:iso:22742:2026:::'
+- content: 'urn:iec:std:iso:22742:2026-05:::'
   type: URN
 date:
 - type: published
@@ -90,13 +90,13 @@ abstract:
   script: Latn
   content: |-
     <p>This document:</p>
-
-    <!-- [if !supportLists]-->specifies the minimum requirements for the design of labels containing a linear bar code and two dimensional (2D) symbols on product packages to convey data between trading partners;
-    <!-- [if !supportLists]-->provides guidance for the formatting on the label of data presented in a linear bar code, 2D symbols or human-readable form;
-    <!-- [if !supportLists]-->provides specific recommendations regarding the choice of linear bar code and 2D symbologies, and specifies quality requirements and classes of bar code density;
-    <!--[endif]-->provides specific recommendations regarding both linear and 2D symbologies, which allow a broad choice for general use of scanning hardware (e.g. area imagers, linear imagers, single line laser scanners, and raster laser scanners);
-    makes recommendations as to label placement, size and the inclusion of free text and any appropriate graphics.
-
+    <ol style="list-style-type: lower-alpha;">
+    <li><!-- [if !supportLists]-->specifies the minimum requirements for the design of labels containing a linear bar code and two dimensional (2D) symbols on product packages to convey data between trading partners;</li>
+    <li><!-- [if !supportLists]-->provides guidance for the formatting on the label of data presented in a linear bar code, 2D symbols or human-readable form;</li>
+    <li><!-- [if !supportLists]-->provides specific recommendations regarding the choice of linear bar code and 2D symbologies, and specifies quality requirements and classes of bar code density;</li>
+    <li><!--[endif]-->provides specific recommendations regarding both linear and 2D symbologies, which allow a broad choice for general use of scanning hardware (e.g. area imagers, linear imagers, single line laser scanners, and raster laser scanners);</li>
+    <li>makes recommendations as to label placement, size and the inclusion of free text and any appropriate graphics.</li>
+    </ol>
     <p>This document supports item identification and supply chain processes, at the product package level, such as inventory control, picking, and point of use.</p>
     <p>NOTE 1        ISO 15394[2] supports the distribution and transportation business processes, so aiding the tracing and tracking of unique shipments.</p>
     <p>NOTE 2        ISO 28219 addresses the direct part marking.</p>
@@ -129,6 +129,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:

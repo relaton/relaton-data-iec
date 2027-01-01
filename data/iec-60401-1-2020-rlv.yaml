@@ -77,7 +77,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: |+
+  content: |-
     IEC 60401-1:2020 RLV contains both the official IEC International Standard and its Redline version. The Redline version is available in English only and provides you with a quick and easy way to compare all the changes between the official IEC Standard and its previous edition.
     <p>IEC 60401-1:2020 provides a nomenclature of the most frequent surface, bulk and shape irregularities relevant to cores made of soft ferrites (magnetic oxides). Most irregularities are graphically exemplified as visual aids. A general recommendation is also given in Annex A for a consistent scheme for specifying the exact location of the irregularity, combining a general name for the location with more detailed qualifiers of the specified location. This document can also be useful as a terminology reference when preparing technical documentation, irregularity inspection specifications, etc. This document also presents a method for defining the designation nomenclature for the major physical attributes of soft ferrite core shapes. The purpose of this document is to facilitate uniform usage of dimensional characters by manufacturers, specifiers, and users when describing core dimensions on drawings, in tables, and on catalogue specification sheets. This second edition cancels and replaces the first edition of IEC 60401-1 published in 2002 and the second edition of IEC 60401-2 published in 2009. This edition constitutes a technical revision. This edition includes the following significant technical changes with respect to the previous editions of IEC 60401-1 and IEC 60401-2:<br/>
     - added the surface irregularity term “pores” in 4.3.1.6;<br/>
@@ -89,7 +89,8 @@ abstract:
     - replaced the location related terms “upper surface of back” with “bottom surface” and “lower surface of back” with “back surface” in Figure A.1;<br/>
     - changed Clause 7 of IEC 60401-1:2002 into Annex A.</p>
 
-
+    <ol style="list-style-type:lower-alpha">
+    </ol>
 status:
   stage:
     content: '60'
@@ -115,6 +116,7 @@ place:
 ext:
   schema_version: v1.1.2
   doctype:
+    abbreviation: IS
     content: international-standard
   flavor: iec
   ics:
@@ -128,4 +130,3 @@ ext:
     abbreviation: PUBLISHED
     content: PUBLISHED
   price_code: iec:RR
-...
